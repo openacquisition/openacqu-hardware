@@ -11990,16 +11990,10 @@
 		(path "/64012f12-ce7d-4486-90ac-546df24347cc/9ffb28d0-fb89-4fbd-85b6-9f4ff4b1ae72")
 		(sheetname "/Core/")
 		(sheetfile "core.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "R+" "G+" "B+" "R-" "G-" "B-")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.15 -1.55)
+			(start -1.167994 -1.55)
 			(end 1.1 -1.55)
 			(stroke
 				(width 0.12)
@@ -12009,10 +12003,10 @@
 			(uuid "7fa67f7d-007e-49ed-9443-2bd52cb9b295")
 		)
 		(fp_line
-			(start -2.15 -1.55)
-			(end -2.15 -1)
+			(start 2.058777 0.725)
+			(end 2.058777 1.55)
 			(stroke
-				(width 0.15)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
@@ -12020,7 +12014,7 @@
 		)
 		(fp_line
 			(start -1.1 1.55)
-			(end 1.1 1.55)
+			(end 2.057578 1.55)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -20580,6 +20574,38 @@
 		(uuid "f5777003-678d-499b-b7c6-bf461563e6b6")
 	)
 	(segment
+		(start 105 76.125)
+		(end 105 77)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U8-INT)")
+		(uuid "0af2c7d1-434b-45e4-9793-19133b0d1a05")
+	)
+	(segment
+		(start 105 77)
+		(end 107.5 77)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U8-INT)")
+		(uuid "ba89008b-1571-4f3f-ae54-a11501e9c552")
+	)
+	(segment
+		(start 107.5 77)
+		(end 107.932 76.568)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U8-INT)")
+		(uuid "e8f34155-5618-4df7-b39d-c61dcae4c986")
+	)
+	(segment
+		(start 107.932 76.568)
+		(end 109 76.568)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U8-INT)")
+		(uuid "ecc3d092-08b3-4648-b515-f3c0b8532b02")
+	)
+	(segment
 		(start 94 72)
 		(end 94 73.55)
 		(width 0.15)
@@ -20854,38 +20880,6 @@
 		(layer "F.Cu")
 		(net "/Core/ON2")
 		(uuid "e04f71b8-9511-4772-9fec-59461fc62f6c")
-	)
-	(segment
-		(start 105 76.125)
-		(end 105 77)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U8-INT)")
-		(uuid "0af2c7d1-434b-45e4-9793-19133b0d1a05")
-	)
-	(segment
-		(start 105 77)
-		(end 107.5 77)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U8-INT)")
-		(uuid "ba89008b-1571-4f3f-ae54-a11501e9c552")
-	)
-	(segment
-		(start 107.5 77)
-		(end 107.932 76.568)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U8-INT)")
-		(uuid "e8f34155-5618-4df7-b39d-c61dcae4c986")
-	)
-	(segment
-		(start 107.932 76.568)
-		(end 109 76.568)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U8-INT)")
-		(uuid "ecc3d092-08b3-4648-b515-f3c0b8532b02")
 	)
 	(zone
 		(net "GND")
