@@ -35,8 +35,8 @@ HOLES = {
     "H3": (132.0, _cad_y(62.0)),  # PCB (132, 62)
     "H4": (132.0, _cad_y(88.0)),  # PCB (132, 88)
 }
-USB_C = (74.6755, _cad_y(75.0))  # J1 PCB (74.6755, 75)
-TYPE_K = (122.0, _cad_y(75.0))  # J4 PCB (122, 75)
+USB_C = (73.4755, _cad_y(75.0))  # J1 PCB (73.4755, 75)
+TYPE_K = (124.25, _cad_y(75.0))  # J4 PCB (124.25, 75)
 LED = (95.0, _cad_y(75.0))  # D1 PCB (95, 75)
 
 # --- Enclosure parameters (2.0 mm walls: PA12-HP / PAC-HP / FDM ABS) ---
@@ -64,30 +64,26 @@ HEAD_RECESS_H = 2.5  # head (2.3) sits 0.2 mm below outer face
 COMPONENT_H = 8.0  # Type-K body height above PCB top (from board STEP)
 LID_GAP = 0.5  # minimal air above Type-K to ceiling underside
 
-# USB-C stadium cutout (left wall): rounded rectangle matching the metal shell,
-# grown by USB_TOL per side for PCB placement tolerance.
-USB_SHELL_W = 11.34  # board STEP shell span along Y
-USB_SHELL_H = 3.21  # board STEP shell span along Z
-USB_SHELL_ZC = 3.176  # shell center Z relative to PCB bottom (board STEP)
-USB_TOL = 0.6  # clearance per side around shell
+# 0.5 mm gap around each connector face where it passes the wall.
+CONN_GAP = 0.5
+# USB-C metal shell at the wall (board STEP section). Wider body sits inboard.
+USB_SHELL_W = 8.94
+USB_SHELL_H = 3.16
+USB_SHELL_ZC = 3.201  # shell center Z relative to PCB bottom
+USB_TOL = CONN_GAP
 USB_W = USB_SHELL_W + 2.0 * USB_TOL
 USB_H = USB_SHELL_H + 2.0 * USB_TOL
 USB_R = USB_H / 2.0  # stadium ends (USB-C profile)
-# Outer overmold recess: keeps 2.0 mm walls elsewhere; local remaining ~1.1 mm.
-# Effective jack setback ≈ CLEAR+WALL−depth ≈ 1.6 mm (≤ ~1.85 mm USB-C guidance).
-USB_RECESS_D = 0.9  # depth from outer face
-USB_RECESS_H = 10.0  # Z height of outer overmold pocket
-USB_RECESS_CLEAR = (USB_RECESS_H - USB_H) / 2.0  # uniform border around through-hole
-USB_RECESS_W = USB_W + 2.0 * USB_RECESS_CLEAR  # match end clearance to top/bottom
-USB_RECESS_R = USB_RECESS_H / 2.0
 
-# Type-K: plug openings face +X. Miniature plug ~16 x 8 mm; jack face ~16.6 x 8.0.
-# Cutout is plug-sized with light clearance so the chassis masks the jack face.
-TK_W = 20.0  # opening span along Y
-TK_H = 10.0  # opening span along Z
-TK_BODY_ZC = 5.60  # Type-K shell center Z relative to PCB bottom (board STEP)
-TK_OPEN_ZC = FLOOR + SUPPORT_H + TK_BODY_ZC  # absolute Z; opening centered here
-TK_OPEN_Z0 = TK_OPEN_ZC - TK_H / 2.0
+# Type-K plug face (board STEP): 16.6 x 8.0, corners R0.5. Openings face +X.
+TK_FACE_W = 16.6
+TK_FACE_H = 8.0
+TK_FACE_R = 0.5
+TK_W = TK_FACE_W + 2.0 * CONN_GAP
+TK_H = TK_FACE_H + 2.0 * CONN_GAP
+TK_R = TK_FACE_R + CONN_GAP
+TK_BODY_ZC = 5.60  # face center Z relative to PCB bottom
+TK_OPEN_ZC = FLOOR + SUPPORT_H + TK_BODY_ZC
 
 # Bivar PLP1-6MM-F rear panel press-fit (datasheet PLP1-XXX-F)
 # Print undersize pilot; drill/ream to datasheet Ø3.10 (0.121 in) for press-fit.
@@ -164,16 +160,41 @@ def usb_stadium_cutter():
     )
 
 
-def usb_overmold_recess_cutter():
-    """Outer pocket so the plug overmold clears before the metal is fully home."""
-    return stadium_cutout_x(
-        OUTER_X0 - 0.2,
-        OUTER_X0 + USB_RECESS_D,
-        USB_C[1],
-        _usb_z_c(),
-        USB_RECESS_W,
-        USB_RECESS_H,
-        USB_RECESS_R,
+def rounded_rect_cutout_x(x0, x1, y_c, z_c, length_y, height_z, radius):
+    """Rounded rectangle extruded along X."""
+    r = min(radius, length_y / 2 - 0.01, height_z / 2 - 0.01)
+    dx = x1 - x0
+    hy = length_y / 2 - r
+    hz = height_z / 2 - r
+    core = Part.makeBox(
+        dx, length_y - 2 * r, height_z,
+        Vector(x0, y_c - (length_y - 2 * r) / 2, z_c - height_z / 2),
+    )
+    band = Part.makeBox(
+        dx, length_y, height_z - 2 * r,
+        Vector(x0, y_c - length_y / 2, z_c - (height_z - 2 * r) / 2),
+    )
+    solid = core.fuse(band)
+    for sy in (-1, 1):
+        for sz in (-1, 1):
+            solid = solid.fuse(
+                Part.makeCylinder(
+                    r, dx, Vector(x0, y_c + sy * hy, z_c + sz * hz), Vector(1, 0, 0)
+                )
+            )
+    return solid.removeSplitter()
+
+
+def typek_cutter():
+    """Type-K face opening through the right wall, 0.5 mm outside the plug face."""
+    return rounded_rect_cutout_x(
+        INNER_X1 - 1.0,
+        OUTER_X1 + 1.0,
+        TYPE_K[1],
+        TK_OPEN_ZC,
+        TK_W,
+        TK_H,
+        TK_R,
     )
 
 
@@ -257,18 +278,9 @@ def make_bottom():
         )
         body = body.cut(cbore).cut(thru)
 
-    # USB-C stadium through left wall + outer overmold recess (same tools as top)
+    # USB-C stadium through left wall (same tool as top)
     body = body.cut(usb_stadium_cutter())
-    body = body.cut(usb_overmold_recess_cutter())
-
-    # Type-K plug opening through right wall
-    tk = Part.makeBox(
-        WALL + CLEAR + 6.0,
-        TK_W,
-        TK_H,
-        Vector(INNER_X1 - 1.0, TYPE_K[1] - TK_W / 2, TK_OPEN_Z0),
-    )
-    body = body.cut(tk)
+    body = body.cut(typek_cutter())
 
     return body.removeSplitter()
 
@@ -307,19 +319,8 @@ def make_top():
     )
     body = body.cut(led)
 
-    # Same full USB-C stadium + overmold recess as bottom
     body = body.cut(usb_stadium_cutter())
-    body = body.cut(usb_overmold_recess_cutter())
-
-    tk_top_z1 = TK_OPEN_Z0 + TK_H
-    if tk_top_z1 > SPLIT_Z:
-        tk = Part.makeBox(
-            WALL + CLEAR + 6.0,
-            TK_W,
-            max(0.1, tk_top_z1 - SPLIT_Z) + 0.5,
-            Vector(INNER_X1 - 1.0, TYPE_K[1] - TK_W / 2, SPLIT_Z - 0.25),
-        )
-        body = body.cut(tk)
+    body = body.cut(typek_cutter())
 
     return body.removeSplitter()
 
@@ -346,12 +347,12 @@ def add_params(doc):
         ("led_final_d_mm", LED_FINAL_D, "PLP1 press-fit after drill/ream (datasheet Ø0.121 in)"),
         ("board_t_mm", BOARD_T, "PCB thickness"),
         ("pcb_top_z_mm", PCB_TOP_Z, "PCB top Z in assembly"),
+        ("conn_gap_mm", CONN_GAP, "Gap around USB-C shell and Type-K face"),
         ("usb_w_mm", USB_W, "USB-C stadium width (Y)"),
         ("usb_h_mm", USB_H, "USB-C stadium height (Z)"),
-        ("usb_tol_mm", USB_TOL, "USB-C clearance per side"),
-        ("usb_recess_d_mm", USB_RECESS_D, "Outer overmold recess depth"),
-        ("usb_recess_w_mm", USB_RECESS_W, "Outer overmold recess width (Y)"),
-        ("usb_recess_h_mm", USB_RECESS_H, "Outer overmold recess height (Z)"),
+        ("tk_w_mm", TK_W, "Type-K opening width (Y)"),
+        ("tk_h_mm", TK_H, "Type-K opening height (Z)"),
+        ("tk_r_mm", TK_R, "Type-K opening corner radius"),
     ]
     sheet.set("A1", "name")
     sheet.set("B1", "value")
