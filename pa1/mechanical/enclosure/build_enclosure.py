@@ -119,7 +119,7 @@ SPLIT_Z = FLOOR + SUPPORT_H + USB_SHELL_ZC
 # --- LPS28DFW nozzle (AN5937 / DS13317) ---
 # Base follows the right PCB end (X=104..116, R6 about H3/H4) and sits on the PCB.
 # The O-ring bore sets X/Y. The body pocket is clearance. H3/H4 are Ø5.
-# Seal waist is a Ø2.2 pilot (drill #37, Ø2.64). Vent is a Ø1.2 pilot (drill Ø1.60).
+# Seal waist is a Ø2.2 pilot (drill #37, Ø2.64). Vent is a Ø1.2 pilot (drill 1/16 in; #52 also works).
 # Barb is 9 mm above the base, for 1/8 in ID x 1/16 in wall tube (OD 6.35 mm).
 RIGHT_HOLES = ("H3", "H4")
 NOZZLE_BASE_T = 2.6
@@ -128,7 +128,7 @@ NOZZLE_SEAL_PILOT_D = 2.2
 NOZZLE_SEAL_DRILL_D = 2.64  # #37 jobber drill, 0.1040 in
 NOZZLE_SEAL_DRILL_DEPTH = 1.6  # from the PCB face; opens the waist
 NOZZLE_VENT_PILOT_D = 1.2
-NOZZLE_VENT_DRILL_D = 1.60
+NOZZLE_VENT_DRILL_D = 1.59  # 1/16 in; #52 (1.61 mm) also works
 NOZZLE_SCREW_D = 5.0
 NOZZLE_BODY_POCKET = 4.4  # 2.8 body + 0.8 mm per side; not a locator
 NOZZLE_BODY_POCKET_D = 0.55
@@ -457,7 +457,7 @@ def add_params(doc):
         ("nozzle_seal_drill_mm", NOZZLE_SEAL_DRILL_D, "#37 drill, from the PCB face, nozzle_seal_drill_depth_mm"),
         ("nozzle_seal_drill_depth_mm", NOZZLE_SEAL_DRILL_DEPTH, "Opens the O-ring waist"),
         ("nozzle_vent_pilot_mm", NOZZLE_VENT_PILOT_D, "Print; drill to nozzle_vent_drill_mm"),
-        ("nozzle_vent_drill_mm", NOZZLE_VENT_DRILL_D, "From the barb tip into the port"),
+        ("nozzle_vent_drill_mm", NOZZLE_VENT_DRILL_D, "1/16 in from the barb tip; #52 also works"),
         ("nozzle_screw_d_mm", NOZZLE_SCREW_D, "H3/H4 clearance; does not locate the nozzle"),
         ("nozzle_clamp_id_mm", NOZZLE_CLAMP_ID, "Top bore, clears 6.35 mm hose OD"),
         ("nozzle_barb_len_mm", NOZZLE_BARB_LEN, "Above the base, 1/8 in ID tube"),

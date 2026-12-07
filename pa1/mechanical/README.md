@@ -33,7 +33,7 @@ Printed pilots, drilled after:
 | Hole | As printed | Drill |
 |---|---|---|
 | O-ring bore | Ø2.2 mm | **#37** (Ø2.64 mm) from the underside port, **1.6 mm** deep |
-| Vent | Ø1.2 mm | **Ø1.60 mm** from the barb tip, until it breaks into the port |
+| Vent | Ø1.2 mm | **1/16 in** (Ø1.59 mm) from the barb tip, until it breaks into the port. A **#52** (Ø1.61 mm) also works. |
 
 The top has an Ø8 mm bore over the barb so the hose can pass, and the end of that ring presses the base onto the PCB. H3 and H4 bosses do the same. The outer top is flush with the barb tip. The bottom pad matches the base outline and meets the underside of the board.
 
