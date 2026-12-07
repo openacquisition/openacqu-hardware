@@ -12,7 +12,7 @@ The right wall follows the PA1 board edge (X=116) and the right mounting holes (
 - `enclosure/openacqu-pa1-enclosure.FCStd` — FreeCAD master (bottom, top, nozzle, board, light pipe, screws)
 - `enclosure/build_enclosure.py` — regenerates the `.FCStd` and export files
 - `enclosure/export/` — STEP and STL for the bottom, top, and nozzle
-- Screw model: `tmp1/mechanical/references/mcmaster-96817A370-M3x12-pan-torx-plus.STEP`
+- `references/mcmaster-96817A370-M3x12-pan-torx-plus.STEP` — M3×12 pan Torx Plus (McMaster 96817A370)
 
 ## Assembly notes
 

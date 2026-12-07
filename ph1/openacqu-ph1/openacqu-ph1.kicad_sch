@@ -1,0 +1,166 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2621f8e5-8f03-4409-8fc3-1378e1ab4580")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 76.2 53.34) (xy 111.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bf9b311-3608-4803-8917-4ce47799cabc")
+	)
+	(wire
+		(pts
+			(xy 76.2 55.88) (xy 111.76 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "851daf4f-cee7-49b7-874b-47512e3de7a0")
+	)
+	(sheet
+		(at 50.8 49.53)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64012f12-ce7d-4486-90ac-546df24347cc")
+		(property "Sheetname" "Core"
+			(at 50.8 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "core.kicad_sch"
+			(at 50.8 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" output
+			(at 76.2 53.34 0)
+			(uuid "9c04ff30-2972-4b62-8cbe-cc26a9f76c9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 76.2 55.88 0)
+			(uuid "bb17d11f-6157-4aab-9cfd-91f86da6768f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 49.53)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9ebaa838-c22e-40e9-96f7-310bed6977cc")
+		(property "Sheetname" "Ph_sensor"
+			(at 111.76 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ph_sensor.kicad_sch"
+			(at 111.76 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" input
+			(at 111.76 53.34 180)
+			(uuid "7a14c9e7-8670-4bf6-816b-e81e34252d4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 111.76 55.88 180)
+			(uuid "b192886e-cc88-4f5d-a82c-0ede431b5270")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

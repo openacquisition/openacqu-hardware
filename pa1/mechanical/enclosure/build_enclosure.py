@@ -18,16 +18,12 @@ from FreeCAD import Vector, Placement, Rotation, Matrix
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 EXPORT_DIR = os.path.join(OUT_DIR, "export")
 REF_DIR = os.path.normpath(os.path.join(OUT_DIR, "..", "references"))
-# Screw STEP is shared with TMP1. The light pipe STEP is regenerated here.
-SHARED_REF = os.path.normpath(
-    os.path.join(OUT_DIR, "..", "..", "..", "tmp1", "mechanical", "references")
-)
 os.makedirs(EXPORT_DIR, exist_ok=True)
 os.makedirs(REF_DIR, exist_ok=True)
 
 BOARD_STEP = os.path.join(REF_DIR, "openacqu-pa1-board.step")
 LIGHTPIPE_STEP = os.path.join(REF_DIR, "bivar-PLP1-6MM-F.step")
-SCREW_STEP = os.path.join(SHARED_REF, "mcmaster-96817A370-M3x12-pan-torx-plus.STEP")
+SCREW_STEP = os.path.join(REF_DIR, "mcmaster-96817A370-M3x12-pan-torx-plus.STEP")
 
 
 def _cad_y(y_pcb):
