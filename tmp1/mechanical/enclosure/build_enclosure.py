@@ -86,9 +86,10 @@ TK_BODY_ZC = 5.60  # face center Z relative to PCB bottom
 TK_OPEN_ZC = FLOOR + SUPPORT_H + TK_BODY_ZC
 
 # Bivar PLP1-6MM-F rear panel press-fit (datasheet PLP1-XXX-F)
-# Print undersize pilot; drill/ream to datasheet Ø3.10 (0.121 in) for press-fit.
+# Print undersize pilot; drill #31 (Ø3.05 mm, 0.120 in) for press-fit.
+# Bivar's press-fit hole is Ø3.10 mm (0.121 in).
 LED_PILOT_D = 2.60  # as-printed pilot (MJF / FDM)
-LED_FINAL_D = 3.10  # drill/ream target after print
+LED_FINAL_D = 3.05  # #31 jobber drill, 0.1200 in
 LED_HOLE_D = LED_PILOT_D
 PLP_BODY = 6.0  # X = body length below flange toward LED
 PLP_FLANGE_T = 1.3  # 0.050 in flange thickness
@@ -344,7 +345,7 @@ def add_params(doc):
         ("outer_h_mm", OUTER_H, "Overall enclosure height"),
         ("split_z_mm", SPLIT_Z, "Bottom/top seam Z"),
         ("led_pilot_d_mm", LED_PILOT_D, "PLP1 as-printed pilot; drill to led_final_d_mm"),
-        ("led_final_d_mm", LED_FINAL_D, "PLP1 press-fit after drill/ream (datasheet Ø0.121 in)"),
+        ("led_final_d_mm", LED_FINAL_D, "#31 drill for PLP1 press-fit; datasheet hole is Ø3.10 mm"),
         ("board_t_mm", BOARD_T, "PCB thickness"),
         ("pcb_top_z_mm", PCB_TOP_Z, "PCB top Z in assembly"),
         ("conn_gap_mm", CONN_GAP, "Gap around USB-C shell and Type-K face"),

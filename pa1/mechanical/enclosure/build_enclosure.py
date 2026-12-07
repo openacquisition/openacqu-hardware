@@ -88,9 +88,10 @@ USB_H = USB_SHELL_H + 2.0 * USB_TOL
 USB_R = USB_H / 2.0  # stadium ends (USB-C profile)
 
 # Bivar PLP1-6MM-F rear panel press-fit (datasheet PLP1-XXX-F)
-# Print undersize pilot; drill/ream to datasheet Ø3.10 (0.121 in) for press-fit.
+# Print undersize pilot; drill #31 (Ø3.05 mm, 0.120 in) for press-fit.
+# Bivar's press-fit hole is Ø3.10 mm (0.121 in).
 LED_PILOT_D = 2.60  # as-printed pilot (MJF / FDM)
-LED_FINAL_D = 3.10  # drill/ream target after print
+LED_FINAL_D = 3.05  # #31 jobber drill, 0.1200 in
 LED_HOLE_D = LED_PILOT_D
 PLP_BODY = 6.0  # X = body length below flange toward LED
 PLP_FLANGE_T = 1.3  # 0.050 in flange thickness
@@ -118,13 +119,13 @@ SPLIT_Z = FLOOR + SUPPORT_H + USB_SHELL_ZC
 # --- LPS28DFW nozzle (AN5937 / DS13317) ---
 # Base follows the right PCB end (X=104..116, R6 about H3/H4) and sits on the PCB.
 # The O-ring bore sets X/Y. The body pocket is clearance. H3/H4 are Ø5.
-# Seal waist is a Ø2.2 pilot (drill Ø2.60). Vent is a Ø1.2 pilot (drill Ø1.60).
+# Seal waist is a Ø2.2 pilot (drill #37, Ø2.64). Vent is a Ø1.2 pilot (drill Ø1.60).
 # Barb is 9 mm above the base, for 1/8 in ID x 1/16 in wall tube (OD 6.35 mm).
 RIGHT_HOLES = ("H3", "H4")
 NOZZLE_BASE_T = 2.6
 NOZZLE_BARB_LEN = 9.0
 NOZZLE_SEAL_PILOT_D = 2.2
-NOZZLE_SEAL_DRILL_D = 2.60
+NOZZLE_SEAL_DRILL_D = 2.64  # #37 jobber drill, 0.1040 in
 NOZZLE_SEAL_DRILL_DEPTH = 1.6  # from the PCB face; opens the waist
 NOZZLE_VENT_PILOT_D = 1.2
 NOZZLE_VENT_DRILL_D = 1.60
@@ -444,7 +445,7 @@ def add_params(doc):
         ("outer_h_mm", OUTER_H, "Overall enclosure height"),
         ("split_z_mm", SPLIT_Z, "Bottom/top seam Z"),
         ("led_pilot_d_mm", LED_PILOT_D, "PLP1 as-printed pilot; drill to led_final_d_mm"),
-        ("led_final_d_mm", LED_FINAL_D, "PLP1 press-fit after drill/ream (datasheet Ø0.121 in)"),
+        ("led_final_d_mm", LED_FINAL_D, "#31 drill for PLP1 press-fit; datasheet hole is Ø3.10 mm"),
         ("board_t_mm", BOARD_T, "PCB thickness"),
         ("pcb_top_z_mm", PCB_TOP_Z, "PCB top Z in assembly"),
         ("conn_gap_mm", CONN_GAP, "Gap around USB-C shell"),
@@ -453,7 +454,7 @@ def add_params(doc):
         ("board_x1_mm", BOARD_X1, "PA1 right board edge"),
         ("nozzle_base_t_mm", NOZZLE_BASE_T, "Sits on the PCB; captures the O-ring"),
         ("nozzle_seal_pilot_mm", NOZZLE_SEAL_PILOT_D, "Print; drill to nozzle_seal_drill_mm"),
-        ("nozzle_seal_drill_mm", NOZZLE_SEAL_DRILL_D, "From the PCB face, nozzle_seal_drill_depth_mm"),
+        ("nozzle_seal_drill_mm", NOZZLE_SEAL_DRILL_D, "#37 drill, from the PCB face, nozzle_seal_drill_depth_mm"),
         ("nozzle_seal_drill_depth_mm", NOZZLE_SEAL_DRILL_DEPTH, "Opens the O-ring waist"),
         ("nozzle_vent_pilot_mm", NOZZLE_VENT_PILOT_D, "Print; drill to nozzle_vent_drill_mm"),
         ("nozzle_vent_drill_mm", NOZZLE_VENT_DRILL_D, "From the barb tip into the port"),

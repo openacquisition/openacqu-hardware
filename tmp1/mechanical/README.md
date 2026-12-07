@@ -23,7 +23,7 @@ Simple two-piece FreeCAD clamshell for the TMP1 PCBA.
 
 - **Left wall:** USB-C (J1), stadium **0.5 mm** outside the metal shell (9.94 × 4.16 mm). No overmold recess.
 - **Right wall:** Type-K miniature jack (J4), **17.6 × 9.0 mm** opening with 1.0 mm corners (**0.5 mm** outside the 16.6 × 8.0 mm face). Plug openings face the board edge; screw terminals face the board center.
-- **Top:** PLP1 pilot Ø2.60 mm over D1 (drill/ream to Ø3.10 mm for press-fit)
+- **Top:** PLP1 pilot Ø2.60 mm over D1 (drill **#31**, Ø3.05 mm, for press-fit)
 - Debug header (J2) is enclosed; no access cutout
 
 ## Print / quote

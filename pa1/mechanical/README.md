@@ -32,7 +32,7 @@ Printed pilots, drilled after:
 
 | Hole | As printed | Drill |
 |---|---|---|
-| O-ring bore | Ø2.2 mm | **Ø2.60 mm** from the underside port, **1.6 mm** deep |
+| O-ring bore | Ø2.2 mm | **#37** (Ø2.64 mm) from the underside port, **1.6 mm** deep |
 | Vent | Ø1.2 mm | **Ø1.60 mm** from the barb tip, until it breaks into the port |
 
 The top has an Ø8 mm bore over the barb so the hose can pass, and the end of that ring presses the base onto the PCB. H3 and H4 bosses do the same. The outer top is flush with the barb tip. The bottom pad matches the base outline and meets the underside of the board.
@@ -41,7 +41,7 @@ The top has an Ø8 mm bore over the barb so the hose can pass, and the end of th
 
 - **Left wall:** USB-C (J1), stadium **0.5 mm** outside the metal shell (9.94 × 4.16 mm). No overmold recess.
 - **Right wall:** closed. PA1 has no Type-K jack.
-- **Top:** PLP1 pilot Ø2.60 mm over D1 (drill/ream to Ø3.10 mm for press-fit). Over U8, an Ø8 mm hose bore in a Ø12 mm ring that clamps the nozzle base. H3/H4 bosses stop on the base; H1/H2 still reach the PCB.
+- **Top:** PLP1 pilot Ø2.60 mm over D1 (drill **#31**, Ø3.05 mm, for press-fit). Over U8, an Ø8 mm hose bore in a Ø12 mm ring that clamps the nozzle base. H3/H4 bosses stop on the base; H1/H2 still reach the PCB.
 - Debug header (J2) is enclosed; no access cutout
 
 ## Print / quote
