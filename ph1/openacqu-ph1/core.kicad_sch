@@ -5854,9 +5854,9 @@
 		)
 		(uuid "0390ab75-77a8-483d-86f7-230e4b58471d")
 	)
-	(text "PH1 0x01"
+	(text "Device addres 0x03 for PH1"
 		(exclude_from_sim no)
-		(at 167.386 159.512 0)
+		(at 176.022 159.512 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5875,6 +5875,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "027d575f-ea17-4ce3-a1b5-c35399b4d559")
+	)
+	(junction
+		(at 163.83 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06f7499b-c7c0-4fce-bda2-33a08996ee90")
 	)
 	(junction
 		(at 255.27 100.33)
@@ -6170,10 +6176,6 @@
 		(at 265.43 119.38)
 		(uuid "bb693e8e-1296-450d-9e20-904d7bf91b62")
 	)
-	(no_connect
-		(at 162.56 166.37)
-		(uuid "dd1a9103-af0f-41c9-8611-a6063e06e697")
-	)
 	(wire
 		(pts
 			(xy 31.75 173.99) (xy 29.21 173.99)
@@ -6353,6 +6355,16 @@
 			(type default)
 		)
 		(uuid "19c4cd42-5aed-48fe-b8f3-ed0dc8b4ea00")
+	)
+	(wire
+		(pts
+			(xy 163.83 166.37) (xy 163.83 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8ebc5c-d53d-4188-95f3-c0bcdf96b977")
 	)
 	(wire
 		(pts
@@ -7033,6 +7045,16 @@
 			(type default)
 		)
 		(uuid "8946a8a6-bd11-4e3f-8960-3231d0a37e39")
+	)
+	(wire
+		(pts
+			(xy 162.56 166.37) (xy 163.83 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae44847-83e0-441d-a7a1-49d03ca508a4")
 	)
 	(wire
 		(pts
@@ -7736,6 +7758,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 163.83) (xy 162.56 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e61c2405-159d-4199-91cc-feadd052a6bc")
+	)
+	(wire
+		(pts
 			(xy 81.28 158.75) (xy 76.2 158.75)
 		)
 		(stroke
@@ -7803,6 +7835,16 @@
 			(type default)
 		)
 		(uuid "f3f0b439-6c07-4ce2-a36f-5c517ba54333")
+	)
+	(wire
+		(pts
+			(xy 165.1 163.83) (xy 163.83 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4274927-0cae-4b51-b987-124bdbf422b0")
 	)
 	(wire
 		(pts
@@ -15078,7 +15120,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 162.56 163.83 270)
+		(at 165.1 163.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15088,7 +15130,7 @@
 		(dnp no)
 		(uuid "7e1a3237-2aa5-4302-aadc-6a2870dcc25a")
 		(property "Reference" "#PWR053"
-			(at 158.75 163.83 0)
+			(at 161.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15099,7 +15141,7 @@
 			)
 		)
 		(property "Value" "+3V3_SYS"
-			(at 170.434 163.83 90)
+			(at 172.974 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15109,7 +15151,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 163.83 0)
+			(at 165.1 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15120,7 +15162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 163.83 0)
+			(at 165.1 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15131,7 +15173,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 162.56 163.83 0)
+			(at 165.1 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
