@@ -130,6 +130,14 @@
           ""
         ],
         [
+          "silk_overlap|135905500|69980174|161b40cf-2b66-48e1-9271-1d421c2e5933|a8f8914b-0596-4e9c-b656-38e9a4f6444a",
+          ""
+        ],
+        [
+          "silk_overlap|137291315|89828713|a8f8914b-0596-4e9c-b656-38e9a4f6444a|b366c9da-8086-4872-9f4c-e5e6b3501fe2",
+          ""
+        ],
+        [
           "solder_mask_bridge|109100000|58275000|e3f23dae-2a36-4424-8332-aa508bc72ad1|c47a5ecd-30c7-48b6-8b80-b74e5b766682",
           ""
         ],
@@ -254,10 +262,6 @@
           ""
         ],
         [
-          "solder_mask_bridge|88412936|84765600|bcbad467-6b1f-4f76-b114-0d16d112d0db|1fa453bc-95f9-4d5e-ac63-3073072075a5",
-          ""
-        ],
-        [
           "solder_mask_bridge|88412936|85017400|bcbad467-6b1f-4f76-b114-0d16d112d0db|d5b2df4c-f627-43f4-a93b-af518f0a91a0",
           ""
         ],
@@ -270,7 +274,11 @@
           ""
         ],
         [
-          "solder_mask_bridge|88561136|85165600|d5b2df4c-f627-43f4-a93b-af518f0a91a0|1fa453bc-95f9-4d5e-ac63-3073072075a5",
+          "solder_mask_bridge|88561136|84765600|1fa453bc-95f9-4d5e-ac63-3073072075a5|bcbad467-6b1f-4f76-b114-0d16d112d0db",
+          ""
+        ],
+        [
+          "solder_mask_bridge|88561136|84972400|1fa453bc-95f9-4d5e-ac63-3073072075a5|d5b2df4c-f627-43f4-a93b-af518f0a91a0",
           ""
         ],
         [
