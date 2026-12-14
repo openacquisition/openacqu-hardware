@@ -107,7 +107,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9ebaa838-c22e-40e9-96f7-310bed6977cc")
-		(property "Sheetname" "Ph_sensor"
+		(property "Sheetname" "ph_sensor"
 			(at 111.76 48.8184 0)
 			(show_name no)
 			(do_not_autoplace no)

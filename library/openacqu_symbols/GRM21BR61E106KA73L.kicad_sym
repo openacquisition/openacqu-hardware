@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10uF/25V/X5R"
+		(property "Value" "10uF"
 			(at 0 -4.064 0)
 			(effects
 				(font
@@ -110,6 +110,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "GRM21BR61E106KA73L_0_0"

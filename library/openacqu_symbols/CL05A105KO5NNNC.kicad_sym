@@ -293,6 +293,15 @@
 				)
 			)
 		)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPN" "C29266"
 			(at 0 0 0)
 			(effects

@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10nF/50V/C0G"
+		(property "Value" "10nF"
 			(at 0 -4.064 0)
 			(effects
 				(font
@@ -110,6 +110,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "GRM1555C1H103JE01D_0_0"

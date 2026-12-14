@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.22uF/16V/X7R"
+		(property "Value" "0.22uF"
 			(at 0 -4.064 0)
 			(effects
 				(font
@@ -110,6 +110,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "CL05B224KO5NNNC_0_0"

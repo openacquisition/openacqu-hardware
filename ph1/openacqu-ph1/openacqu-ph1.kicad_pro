@@ -78,35 +78,99 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|77780500|72100000|c698dd41-3caa-463e-84bd-fe04c5f14659|7642cf10-8a14-469d-aa44-6e09b03cabfb",
+          "copper_edge_clearance|138000000|54750000|ab60b384-13a4-4222-97cb-a37365c79d3b|309e910e-7d06-4f97-9fd6-95fe9ec1a2af",
           ""
         ],
         [
-          "hole_clearance|77780500|72300000|7bdd03ca-b7fc-4cd7-a715-d52ba6c086dd|7642cf10-8a14-469d-aa44-6e09b03cabfb",
+          "copper_edge_clearance|138000000|55360000|ab60b384-13a4-4222-97cb-a37365c79d3b|e90739fa-7666-4790-82a1-ad4f64f3ae10",
           ""
         ],
         [
-          "hole_clearance|77780500|77700000|46b1c69a-34d4-4c80-981f-0e3ca8764052|f25e1c1b-3122-4aa4-a1b0-1dcee379b66a",
+          "copper_edge_clearance|138000000|59430000|ab60b384-13a4-4222-97cb-a37365c79d3b|894c0b96-737d-44ec-b13c-280706d43c0e",
           ""
         ],
         [
-          "hole_clearance|77780500|77900000|8ac0d9a1-f032-46e4-871f-d11ecb8506cb|f25e1c1b-3122-4aa4-a1b0-1dcee379b66a",
+          "copper_edge_clearance|138000000|64310000|ab60b384-13a4-4222-97cb-a37365c79d3b|3233925c-1e9e-4992-a1a4-e64f91c6392f",
           ""
         ],
         [
-          "silk_edge_clearance|138000000|66750000|ab60b384-13a4-4222-97cb-a37365c79d3b|f9ba62a2-0d1e-43e0-a485-dabc0b47026c",
+          "copper_edge_clearance|138000000|64600000|ab60b384-13a4-4222-97cb-a37365c79d3b|d8cb4860-2370-4ef8-b45b-39a1e2f49e48",
           ""
         ],
         [
-          "silk_edge_clearance|138000000|83150000|ab60b384-13a4-4222-97cb-a37365c79d3b|a1ac52fc-dda0-42c1-9bfe-01c7e97e46d9",
+          "hole_clearance|76580500|72100000|c698dd41-3caa-463e-84bd-fe04c5f14659|7642cf10-8a14-469d-aa44-6e09b03cabfb",
           ""
         ],
         [
-          "silk_edge_clearance|71000500|70530000|1a9bcc6c-cc3f-46df-913d-f8070a143b0d|fe4317d2-a594-4030-a938-beebde55e5d3",
+          "hole_clearance|76580500|72300000|7bdd03ca-b7fc-4cd7-a715-d52ba6c086dd|7642cf10-8a14-469d-aa44-6e09b03cabfb",
           ""
         ],
         [
-          "silk_edge_clearance|71000500|79470000|1a9bcc6c-cc3f-46df-913d-f8070a143b0d|739db0a7-2ac5-4c4b-a613-58235ac3cc20",
+          "hole_clearance|76580500|77700000|46b1c69a-34d4-4c80-981f-0e3ca8764052|f25e1c1b-3122-4aa4-a1b0-1dcee379b66a",
+          ""
+        ],
+        [
+          "hole_clearance|76580500|77900000|8ac0d9a1-f032-46e4-871f-d11ecb8506cb|f25e1c1b-3122-4aa4-a1b0-1dcee379b66a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|138000000|51900000|ab60b384-13a4-4222-97cb-a37365c79d3b|063e59ed-a8e8-472c-8d85-f08573f5980e",
+          ""
+        ],
+        [
+          "silk_edge_clearance|138000000|66100000|ab60b384-13a4-4222-97cb-a37365c79d3b|98ff7d35-6f0a-40f2-af20-e783ebb921cb",
+          ""
+        ],
+        [
+          "silk_edge_clearance|71000000|70530000|1a9bcc6c-cc3f-46df-913d-f8070a143b0d|fe4317d2-a594-4030-a938-beebde55e5d3",
+          ""
+        ],
+        [
+          "silk_edge_clearance|71000000|79470000|1a9bcc6c-cc3f-46df-913d-f8070a143b0d|739db0a7-2ac5-4c4b-a613-58235ac3cc20",
+          ""
+        ],
+        [
+          "solder_mask_bridge|109100000|58275000|e3f23dae-2a36-4424-8332-aa508bc72ad1|c47a5ecd-30c7-48b6-8b80-b74e5b766682",
+          ""
+        ],
+        [
+          "solder_mask_bridge|109100000|58775000|c47a5ecd-30c7-48b6-8b80-b74e5b766682|5ab8c059-3d4c-494a-ba73-38190c25cded",
+          ""
+        ],
+        [
+          "solder_mask_bridge|109100000|59275000|5ab8c059-3d4c-494a-ba73-38190c25cded|94d18fe5-ed8e-4de1-a2b0-992f1a749bdd",
+          ""
+        ],
+        [
+          "solder_mask_bridge|110400000|59975000|43e62f1f-1cc5-4f01-a530-a60e264c10d9|a20d0fb3-1528-4821-af12-2a63a4707198",
+          ""
+        ],
+        [
+          "solder_mask_bridge|110600000|56975000|a53863f2-d1b0-4d22-9763-339717064760|d68f2d10-a1bc-45e5-a5ed-2384553b2f65",
+          ""
+        ],
+        [
+          "solder_mask_bridge|110900000|59975000|a20d0fb3-1528-4821-af12-2a63a4707198|bfa9b875-9a31-4394-a37e-25e9f9a83c7a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|111100000|56975000|7c77108f-22c5-4f1b-83cc-f6c3964643f3|a53863f2-d1b0-4d22-9763-339717064760",
+          ""
+        ],
+        [
+          "solder_mask_bridge|111400000|59975000|bfa9b875-9a31-4394-a37e-25e9f9a83c7a|0921e8a3-1b69-454e-81ba-ae4d8397a720",
+          ""
+        ],
+        [
+          "solder_mask_bridge|112100000|58475000|9cbf609b-d108-4747-95f4-402dd312e44d|a51092a6-3e90-444d-96d6-4d931f2080b5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|112100000|58975000|aef4ca38-f523-4811-9294-5e493609813d|9cbf609b-d108-4747-95f4-402dd312e44d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|112100000|59475000|15f05fa7-c468-4fde-890b-9f5b2333323a|aef4ca38-f523-4811-9294-5e493609813d",
           ""
         ],
         [
@@ -178,15 +242,7 @@
           ""
         ],
         [
-          "solder_mask_bridge|88012936|86717400|1bf1a4fa-993f-43c9-9bdc-9727b43fa8ec|f82b9231-9053-4225-bff1-f0ce2dffc720",
-          ""
-        ],
-        [
           "solder_mask_bridge|88043750|73205000|d7510829-6f83-45eb-84b4-6cca550b77ef|00b861f5-63e8-49ad-ad55-39ada934dcfe",
-          ""
-        ],
-        [
-          "solder_mask_bridge|88141438|85792098|e3280b23-7d12-4d5d-83da-8e73fd6c1136|1bf1a4fa-993f-43c9-9bdc-9727b43fa8ec",
           ""
         ],
         [
@@ -258,7 +314,19 @@
           ""
         ],
         [
-          "starved_thermal|78355500|71800000|7cdd1b9e-1c32-4d2a-ae7d-89b067e1cb9b|c698dd41-3caa-463e-84bd-fe04c5f14659|F.Cu",
+          "starved_thermal|102000000|73853219|7cdd1b9e-1c32-4d2a-ae7d-89b067e1cb9b|92e4f43a-07b4-441f-a675-4478a0b77bc0|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|112208754|65986622|7cdd1b9e-1c32-4d2a-ae7d-89b067e1cb9b|ad4935fa-dca1-43bc-9f90-f2aa461a9b1f|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|130001285|62983321|7cdd1b9e-1c32-4d2a-ae7d-89b067e1cb9b|fb62fd99-0b86-40a0-9c50-88d5e25619b1|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|77155500|71800000|7cdd1b9e-1c32-4d2a-ae7d-89b067e1cb9b|c698dd41-3caa-463e-84bd-fe04c5f14659|F.Cu",
           ""
         ],
         [
@@ -1130,7 +1198,7 @@
         "uuid": "2621f8e5-8f03-4409-8fc3-1378e1ab4580"
       }
     ],
-    "used_designators": "#PWR47-65,C11-12,C24,C32-36,J3-4,R25,R27-29,U8-9,U11",
+    "used_designators": "#PWR47-71,C11-12,C24,C32-37,D5-7,J3-4,R25,R27-29,U8-9,U11",
     "variants": []
   },
   "sheets": [
@@ -1144,7 +1212,7 @@
     ],
     [
       "9ebaa838-c22e-40e9-96f7-310bed6977cc",
-      "Ph_sensor"
+      "ph_sensor"
     ]
   ],
   "text_variables": {},

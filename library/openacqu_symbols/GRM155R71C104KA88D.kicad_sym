@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100nF/16V/X7R"
+		(property "Value" "100nF"
 			(at 0 -4.064 0)
 			(effects
 				(font
@@ -110,6 +110,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "GRM155R71C104KA88D_0_0"

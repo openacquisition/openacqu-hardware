@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100nF/50V/NPO"
+		(property "Value" "100nF"
 			(at 0 -5.0885 0)
 			(effects
 				(font
@@ -96,6 +96,23 @@
 			)
 		)
 		(property "JLCPN" "C363929"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 1.778 -5.334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
 			(at 0 0 0)
 			(effects
 				(font

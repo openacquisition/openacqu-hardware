@@ -1209,6 +1209,28 @@
 					)
 				)
 			)
+			(property "Dielectric" "X5R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPN" "C29266"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "CL05A105KO5NNNC_0_0"
 				(rectangle
 					(start 0 -1.9069)
@@ -1291,7 +1313,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.22uF/16V/X7R"
+			(property "Value" "0.22uF"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1303,7 +1325,7 @@
 				)
 			)
 			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1314,7 +1336,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.samsungsem.com/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1325,7 +1347,7 @@
 					)
 				)
 			)
-			(property "Description" "0.22uF 16V X7R 0402"
+			(property "Description" "0.22 µF ±10% 16 V X7R ceramic capacitor 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1336,8 +1358,8 @@
 					)
 				)
 			)
-			(property "L1_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "MF" "Samsung"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1349,199 +1371,7 @@
 				)
 			)
 			(property "Package" "0402 Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "IPC 7351B"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_min" "0.45"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_min" "0.95"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_nom" "1.0"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_min" "0.15"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_max" "1.05"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_nom" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_min" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1553,7 +1383,19 @@
 				)
 			)
 			(property "MP" "CL05B224KO5NNNC"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Samsung"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1575,58 +1417,21 @@
 					)
 				)
 			)
-			(property "E_nom" "0.5"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
 			(property "Voltage" "16V"
 				(at 1.778 -5.334 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1695,7 +1500,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GRM1555C1H102JA01D:GRM1555C1H102JA01D"
+		(symbol "ESD321DPYR:ESD321DPYR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1704,8 +1509,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 3.8109 0)
+			(property "Reference" "D"
+				(at -5.0835 2.4159 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1715,8 +1520,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "1nF/50V/C0G"
-				(at 0 -4.064 0)
+			(property "Value" "ESD321DPYR"
+				(at -5.0854 -4.9611 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1726,8 +1531,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-				(at 0.508 -9.144 0)
+			(property "Footprint" "openacqu_footprints:TVS_ESD321DPYR"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1749,7 +1554,7 @@
 					)
 				)
 			)
-			(property "Description" "1nF 50V C0G 0402"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1760,8 +1565,8 @@
 					)
 				)
 			)
-			(property "L1_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "MF" "Texas Instruments"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1772,8 +1577,8 @@
 					(justify bottom)
 				)
 			)
-			(property "Package" "0402 Murata"
-				(at 0.508 -9.144 0)
+			(property "Description_1" "0.9pF 3.6V ±30kV ESD protection diode with 6.8V 16A TLP clamping for USB 2.0"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1784,8 +1589,8 @@
 					(justify bottom)
 				)
 			)
-			(property "STANDARD" "IPC 7351B"
-				(at 0.508 -9.144 0)
+			(property "Package" "X1SON-2 Texas Instruments"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1796,8 +1601,8 @@
 					(justify bottom)
 				)
 			)
-			(property "E_min" "0.45"
-				(at 0.508 -9.144 0)
+			(property "Price" "None"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1808,8 +1613,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MF" "Murata"
-				(at 0.508 -9.144 0)
+			(property "Check_prices" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=eda"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1820,8 +1625,8 @@
 					(justify bottom)
 				)
 			)
-			(property "D_min" "0.95"
-				(at 0.508 -9.144 0)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1832,8 +1637,8 @@
 					(justify bottom)
 				)
 			)
-			(property "D_nom" "1.0"
-				(at 0.508 -9.144 0)
+			(property "PARTREV" "B"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1844,8 +1649,8 @@
 					(justify bottom)
 				)
 			)
-			(property "L_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=snap"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1856,104 +1661,8 @@
 					(justify bottom)
 				)
 			)
-			(property "E_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_max" "1.05"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_nom" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_min" "0.55"
-				(at 0.508 -9.144 0)
+			(property "MP" "ESD321DPYR"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1965,7 +1674,220 @@
 				)
 			)
 			(property "Availability" "In Stock"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "ESD321DPYR_0_0"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM1555C1H102JA01D:GRM1555C1H102JA01D"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "1nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1977,7 +1899,19 @@
 				)
 			)
 			(property "MP" "GRM1555C1H102JA01D"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1999,58 +1933,21 @@
 					)
 				)
 			)
-			(property "E_nom" "0.5"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Voltage" "16V"
+			(property "Voltage" "50V"
 				(at 1.778 -5.334 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "C0G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2139,7 +2036,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "10nF/50V/C0G"
+			(property "Value" "10nF"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2151,7 +2048,7 @@
 				)
 			)
 			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2162,7 +2059,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.murata.com/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2173,7 +2070,7 @@
 					)
 				)
 			)
-			(property "Description" "10nF 50V C0G 0402"
+			(property "Description" "10 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2184,8 +2081,8 @@
 					)
 				)
 			)
-			(property "L1_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "MF" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2197,199 +2094,7 @@
 				)
 			)
 			(property "Package" "0402 Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "IPC 7351B"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_min" "0.45"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_min" "0.95"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_nom" "1.0"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_min" "0.15"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_max" "1.05"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_nom" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_min" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2401,7 +2106,19 @@
 				)
 			)
 			(property "MP" "GRM1555C1H103JE01D"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2423,58 +2140,21 @@
 					)
 				)
 			)
-			(property "E_nom" "0.5"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Voltage" "16V"
+			(property "Voltage" "50V"
 				(at 1.778 -5.334 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "C0G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2563,7 +2243,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "100nF/16V/X7R"
+			(property "Value" "100nF"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2575,7 +2255,7 @@
 				)
 			)
 			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2586,7 +2266,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.murata.com/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2597,7 +2277,7 @@
 					)
 				)
 			)
-			(property "Description" "100nF 16V X7R 0402"
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2608,8 +2288,8 @@
 					)
 				)
 			)
-			(property "L1_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "MF" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2621,199 +2301,7 @@
 				)
 			)
 			(property "Package" "0402 Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "IPC 7351B"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_min" "0.45"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_min" "0.95"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_nom" "1.0"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_min" "0.15"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_max" "1.05"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_nom" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_min" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2825,7 +2313,19 @@
 				)
 			)
 			(property "MP" "GRM155R71C104KA88D"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2847,8 +2347,122 @@
 					)
 				)
 			)
-			(property "E_nom" "0.5"
-				(at 0.508 -9.144 0)
+			(property "Voltage" "16V"
+				(at 1.778 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_0_0"
+				(rectangle
+					(start 0 -1.9069)
+					(end 0.635 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.9069 -1.9069)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM155R71C104KA88D_1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2859,8 +2473,30 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Samsung"
-				(at 0.508 -9.144 0)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2871,8 +2507,8 @@
 					(justify bottom)
 				)
 			)
-			(property "Price" "None"
-				(at 0.508 -9.144 0)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2883,8 +2519,8 @@
 					(justify bottom)
 				)
 			)
-			(property "L_nom" "0.25"
-				(at 0.508 -9.144 0)
+			(property "MP" "GRM155R71C104KA88D"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2893,6 +2529,29 @@
 						(size 1.27 1.27)
 					)
 					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "JLCPN" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(property "Voltage" "16V"
@@ -2905,7 +2564,846 @@
 					)
 				)
 			)
-			(symbol "GRM155R71C104KA88D_0_0"
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_1_0_0"
+				(rectangle
+					(start 0 -1.9069)
+					(end 0.635 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.9069 -1.9069)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM155R71C104KA88D_2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "GRM155R71C104KA88D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "JLCPN" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16V"
+				(at 1.778 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_2_0_0"
+				(rectangle
+					(start 0 -1.9069)
+					(end 0.635 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.9069 -1.9069)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM155R71C104KA88D_3"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "GRM155R71C104KA88D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "JLCPN" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16V"
+				(at 1.778 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_3_0_0"
+				(rectangle
+					(start 0 -1.9069)
+					(end 0.635 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.9069 -1.9069)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM155R71C104KA88D_4"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "GRM155R71C104KA88D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "JLCPN" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16V"
+				(at 1.778 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_4_0_0"
+				(rectangle
+					(start 0 -1.9069)
+					(end 0.635 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.9069 -1.9069)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GRM155R71C104KA88D_5"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.murata.com/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "0402 Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "GRM155R71C104KA88D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "JLCPN" "C71629"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16V"
+				(at 1.778 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C104KA88D_5_0_0"
 				(rectangle
 					(start 0 -1.9069)
 					(end 0.635 1.905)
@@ -2987,7 +3485,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "10uF/25V/X5R"
+			(property "Value" "10uF"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2999,7 +3497,7 @@
 				)
 			)
 			(property "Footprint" "openacqu_footprints:CAPC2012X140N"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3010,7 +3508,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.murata.com/"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3021,7 +3519,7 @@
 					)
 				)
 			)
-			(property "Description" "10uF 25V X5R 0805"
+			(property "Description" "10 µF ±10% 25 V X5R ceramic capacitor 0805"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3032,8 +3530,8 @@
 					)
 				)
 			)
-			(property "L1_min" "0.15"
-				(at 0.508 -9.144 0)
+			(property "MF" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3045,199 +3543,7 @@
 				)
 			)
 			(property "Package" "0805 Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "IPC 7351B"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_min" "0.45"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "Murata"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_min" "0.95"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_nom" "1.0"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_min" "0.15"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "E_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_max" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "D_max" "1.05"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_nom" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L1_max" "0.35"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "A_min" "0.55"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3249,7 +3555,19 @@
 				)
 			)
 			(property "MP" "GRM21BR61E106KA73L"
-				(at 0.508 -9.144 0)
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3271,58 +3589,21 @@
 					)
 				)
 			)
-			(property "E_nom" "0.5"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Samsung"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "L_nom" "0.25"
-				(at 0.508 -9.144 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Voltage" "16V"
+			(property "Voltage" "25V"
 				(at 1.778 -5.334 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X5R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5502,9 +5783,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "PH SENSOR AFE"
+	(text "pH Sensor AFE"
 		(exclude_from_sim no)
-		(at 214.884 20.32 0)
+		(at 219.71 30.734 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5513,6 +5794,18 @@
 			(justify left bottom)
 		)
 		(uuid "4e32d795-9519-4797-919d-7c7098f435a2")
+	)
+	(text "Onboard Temp Sensor"
+		(exclude_from_sim no)
+		(at 56.134 67.31 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "56d7350f-a754-42f7-a48c-d7b49a0a324f")
 	)
 	(text "RTD 3-wire front-end"
 		(exclude_from_sim no)
@@ -5569,12 +5862,6 @@
 		(uuid "03c65500-22ea-4949-a067-602425cd8545")
 	)
 	(junction
-		(at 114.3 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06823b8d-50c2-4e71-9664-2d8f83b2f7fa")
-	)
-	(junction
 		(at 30.48 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5593,7 +5880,7 @@
 		(uuid "1356ff5c-abbe-452c-8657-d37aab01475b")
 	)
 	(junction
-		(at 104.14 125.73)
+		(at 124.46 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15042b85-7992-40fc-863e-4128b14eca3b")
@@ -5623,12 +5910,6 @@
 		(uuid "277c7c70-0fee-413c-abcf-3ce7f9f91fb5")
 	)
 	(junction
-		(at 120.65 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28a9df52-0106-43de-9920-f90da2bba775")
-	)
-	(junction
 		(at 161.29 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5653,12 +5934,6 @@
 		(uuid "4221e64b-1f42-4d61-b73a-63b0552f496d")
 	)
 	(junction
-		(at 120.65 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43e88d72-8940-4258-889d-38e2e86c1b23")
-	)
-	(junction
 		(at 149.86 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5671,13 +5946,7 @@
 		(uuid "4c618985-d435-481a-973e-d50c51ed2998")
 	)
 	(junction
-		(at 114.3 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64cd3a9e-3818-4577-a728-00afdd090a84")
-	)
-	(junction
-		(at 127 114.3)
+		(at 135.89 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73233735-d9e6-4ea4-a1e5-4e444613b6fc")
@@ -5689,13 +5958,19 @@
 		(uuid "7575b134-404d-4598-9f43-a8a3c5556254")
 	)
 	(junction
-		(at 36.83 135.89)
+		(at 40.64 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ab3e646-dd6f-4441-b8fb-4512cad6bb59")
 	)
 	(junction
-		(at 127 135.89)
+		(at 201.93 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d211638-0ec6-425b-846d-42ba56bdeb18")
+	)
+	(junction
+		(at 135.89 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "806ab431-9fdb-4255-ae3b-22689a92eae6")
@@ -5713,7 +5988,19 @@
 		(uuid "8b9b6018-933c-4cab-b2c2-759a02588c39")
 	)
 	(junction
-		(at 19.05 135.89)
+		(at 120.65 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e8573b4-262a-43e0-bb33-679637919a6e")
+	)
+	(junction
+		(at 191.77 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a107f472-b7a5-40e4-8492-d1bb062d6f08")
+	)
+	(junction
+		(at 26.67 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a415ce8f-07a7-4142-aabd-13fb7462abc6")
@@ -5725,13 +6012,25 @@
 		(uuid "a71f71b4-40a4-4228-bcfc-126301f83edc")
 	)
 	(junction
-		(at 19.05 146.05)
+		(at 26.67 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8909123-49b1-49d7-a42f-a79f149ad0d2")
 	)
 	(junction
-		(at 219.71 101.6)
+		(at 115.57 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa48c807-fe1e-4db5-9ae1-c316a75c1fc4")
+	)
+	(junction
+		(at 181.61 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa84fc57-cdd1-4054-bb21-efca53da698b")
+	)
+	(junction
+		(at 48.26 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ace0e184-14bb-47bf-a65a-8a59dc131619")
@@ -5743,7 +6042,13 @@
 		(uuid "b95dd725-d13a-45c1-9412-5df90de5f5f6")
 	)
 	(junction
-		(at 104.14 114.3)
+		(at 105.41 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba387564-70e7-4466-878d-3d100a787ac9")
+	)
+	(junction
+		(at 124.46 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2552114-60e0-4b67-b3e7-8d5a9e087dd1")
@@ -5809,7 +6114,7 @@
 		(uuid "f77662ed-fae8-45ac-b47a-6b65e3002701")
 	)
 	(junction
-		(at 241.3 125.73)
+		(at 62.23 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd59ca66-1665-4924-9990-3731fdbd2df8")
@@ -5827,7 +6132,7 @@
 		(uuid "b353d928-b710-48ac-80bd-fbf03bfec3ca")
 	)
 	(no_connect
-		(at 271.78 114.3)
+		(at 92.71 88.9)
 		(uuid "ee02bc5c-ea28-456a-adda-2546da4b86b5")
 	)
 	(wire
@@ -5882,7 +6187,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 123.19) (xy 127 135.89)
+			(xy 135.89 124.46) (xy 135.89 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5912,7 +6217,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 107.95) (xy 240.03 107.95)
+			(xy 64.77 82.55) (xy 60.96 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5922,23 +6227,13 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 125.73) (xy 142.24 125.73)
+			(xy 191.77 125.73) (xy 191.77 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0eb7190f-0d05-4f9c-bbc2-e5079138a5dc")
-	)
-	(wire
-		(pts
-			(xy 114.3 170.18) (xy 120.65 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f85bb5b-9676-476c-bf63-fb6744f89f74")
+		(uuid "0e690a89-12d8-4f0c-bfe8-f20072ba45d1")
 	)
 	(wire
 		(pts
@@ -5962,7 +6257,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 133.35) (xy 19.05 135.89)
+			(xy 26.67 133.35) (xy 26.67 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5982,7 +6277,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 114.3) (xy 127 115.57)
+			(xy 135.89 114.3) (xy 135.89 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6002,7 +6297,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 170.18) (xy 114.3 170.18)
+			(xy 91.44 170.18) (xy 139.7 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6042,23 +6337,13 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 146.05) (xy 19.05 147.32)
+			(xy 26.67 146.05) (xy 26.67 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "21c0d92e-620e-4ba7-9695-6a5416898b31")
-	)
-	(wire
-		(pts
-			(xy 120.65 125.73) (xy 120.65 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2575d5b1-5134-4aa5-b634-669427879403")
 	)
 	(wire
 		(pts
@@ -6082,17 +6367,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 49.53) (xy 254 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "299685f2-904c-4136-b75e-48576837f6fd")
-	)
-	(wire
-		(pts
-			(xy 240.03 107.95) (xy 240.03 101.6)
+			(xy 60.96 82.55) (xy 60.96 76.2)
 		)
 		(stroke
 			(width 0)
@@ -6122,7 +6397,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 144.78) (xy 19.05 146.05)
+			(xy 26.67 144.78) (xy 26.67 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6142,7 +6417,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 146.05) (xy 19.05 146.05)
+			(xy 40.64 146.05) (xy 26.67 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6182,7 +6457,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 114.3) (xy 243.84 114.3)
+			(xy 60.96 88.9) (xy 64.77 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6212,7 +6487,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 125.73) (xy 243.84 125.73)
+			(xy 62.23 100.33) (xy 64.77 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6252,6 +6527,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 148.59) (xy 120.65 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45cffeeb-5ac8-4a57-95c9-9e6578ae08c4")
+	)
+	(wire
+		(pts
 			(xy 193.04 80.01) (xy 193.04 87.63)
 		)
 		(stroke
@@ -6282,7 +6567,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 57.15) (xy 254 54.61)
+			(xy 262.89 57.15) (xy 262.89 54.61)
 		)
 		(stroke
 			(width 0)
@@ -6299,6 +6584,26 @@
 			(type default)
 		)
 		(uuid "4caba222-f0a0-4f1c-9d68-5c43e05ff976")
+	)
+	(wire
+		(pts
+			(xy 115.57 125.73) (xy 115.57 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d1227d0-d3ed-45d5-9b33-686211b9d24f")
+	)
+	(wire
+		(pts
+			(xy 115.57 148.59) (xy 115.57 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d3ab7d2-1836-43c8-bec4-eb51080c17f4")
 	)
 	(wire
 		(pts
@@ -6322,26 +6627,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 114.3) (xy 114.3 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f97548f-30c3-4115-a032-62a0c0e3cf65")
-	)
-	(wire
-		(pts
-			(xy 127 135.89) (xy 142.24 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50828318-20cc-4bbf-8087-bf37084d2267")
-	)
-	(wire
-		(pts
 			(xy 175.26 86.36) (xy 175.26 87.63)
 		)
 		(stroke
@@ -6362,7 +6647,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 52.07) (xy 254 52.07)
+			(xy 250.19 52.07) (xy 260.35 52.07)
 		)
 		(stroke
 			(width 0)
@@ -6412,7 +6697,17 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 114.3) (xy 104.14 114.3)
+			(xy 115.57 125.73) (xy 142.24 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ace832b-d2af-44a6-bbdc-0b2e08f189c9")
+	)
+	(wire
+		(pts
+			(xy 95.25 114.3) (xy 105.41 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6432,7 +6727,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 125.73) (xy 176.53 125.73)
+			(xy 162.56 125.73) (xy 191.77 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6442,7 +6737,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 125.73) (xy 104.14 125.73)
+			(xy 96.52 125.73) (xy 115.57 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6452,7 +6747,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 129.54) (xy 241.3 125.73)
+			(xy 62.23 104.14) (xy 62.23 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6502,6 +6797,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 114.3) (xy 142.24 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ad2a7fa-1b2b-4453-ad11-ec1f8115693f")
+	)
+	(wire
+		(pts
 			(xy 57.15 36.83) (xy 52.07 36.83)
 		)
 		(stroke
@@ -6519,6 +6824,16 @@
 			(type default)
 		)
 		(uuid "6d8bba6c-edaf-4fa1-914f-d7a8004f65a2")
+	)
+	(wire
+		(pts
+			(xy 191.77 125.73) (xy 210.82 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "704eb2cd-424e-4e7c-99eb-2c7f3cba0364")
 	)
 	(wire
 		(pts
@@ -6552,7 +6867,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 57.15) (xy 254 57.15)
+			(xy 250.19 57.15) (xy 262.89 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6572,7 +6887,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 101.6) (xy 219.71 102.87)
+			(xy 48.26 76.2) (xy 48.26 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6632,7 +6947,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 135.89) (xy 127 135.89)
+			(xy 97.79 135.89) (xy 120.65 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6659,16 +6974,6 @@
 			(type default)
 		)
 		(uuid "7cd6cfdd-6299-420d-8d2e-d420832187f4")
-	)
-	(wire
-		(pts
-			(xy 104.14 114.3) (xy 114.3 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fc2e853-d136-4c8c-b758-f8247901961c")
 	)
 	(wire
 		(pts
@@ -6772,6 +7077,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 128.27) (xy 210.82 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a085cc6-f289-479a-8a06-2b56d4945e29")
+	)
+	(wire
+		(pts
 			(xy 161.29 57.15) (xy 161.29 58.42)
 		)
 		(stroke
@@ -6792,7 +7107,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 120.65) (xy 241.3 120.65)
+			(xy 64.77 95.25) (xy 62.23 95.25)
 		)
 		(stroke
 			(width 0)
@@ -6862,7 +7177,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 135.89) (xy 52.07 135.89)
+			(xy 40.64 135.89) (xy 52.07 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6909,16 +7224,6 @@
 			(type default)
 		)
 		(uuid "982e997e-77e8-4368-a2d7-4411fbcc9afe")
-	)
-	(wire
-		(pts
-			(xy 104.14 125.73) (xy 120.65 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99445bcc-86a9-4114-b076-d99a186717c8")
 	)
 	(wire
 		(pts
@@ -6972,16 +7277,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 160.02) (xy 114.3 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9da980ef-184d-49d7-a283-d95478751129")
-	)
-	(wire
-		(pts
 			(xy 214.63 41.91) (xy 212.09 41.91)
 		)
 		(stroke
@@ -6992,7 +7287,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 144.78) (xy 36.83 146.05)
+			(xy 40.64 144.78) (xy 40.64 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7012,7 +7307,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 101.6) (xy 219.71 101.6)
+			(xy 60.96 76.2) (xy 48.26 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7062,6 +7357,46 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 148.59) (xy 105.41 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aacc3404-76ae-43fd-8eea-cd612b380149")
+	)
+	(wire
+		(pts
+			(xy 120.65 135.89) (xy 142.24 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae203cb5-ce42-426e-8feb-4005243ff7dc")
+	)
+	(wire
+		(pts
+			(xy 250.19 49.53) (xy 260.35 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae852cb2-2bf3-4883-885e-287d4efc5a49")
+	)
+	(wire
+		(pts
+			(xy 120.65 135.89) (xy 120.65 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d9abcb-b45f-4d03-9cdf-585f99509ec1")
+	)
+	(wire
+		(pts
 			(xy 162.56 142.24) (xy 170.18 142.24)
 		)
 		(stroke
@@ -7069,6 +7404,16 @@
 			(type default)
 		)
 		(uuid "b14f296b-9546-4338-b709-893fef1f7cb4")
+	)
+	(wire
+		(pts
+			(xy 181.61 123.19) (xy 210.82 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b201fa85-d4b5-46be-8cce-1debe6869200")
 	)
 	(wire
 		(pts
@@ -7102,7 +7447,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 135.89) (xy 19.05 135.89)
+			(xy 40.64 135.89) (xy 26.67 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7122,7 +7467,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 123.19) (xy 176.53 123.19)
+			(xy 170.18 123.19) (xy 181.61 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7142,7 +7487,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 128.27) (xy 176.53 128.27)
+			(xy 170.18 128.27) (xy 201.93 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7152,7 +7497,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 137.16) (xy 36.83 135.89)
+			(xy 40.64 137.16) (xy 40.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -7162,17 +7507,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 160.02) (xy 120.65 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7b1b0d4-cee5-46c3-953a-d9ec81999fe1")
-	)
-	(wire
-		(pts
-			(xy 241.3 120.65) (xy 241.3 125.73)
+			(xy 62.23 95.25) (xy 62.23 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7182,23 +7517,23 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 110.49) (xy 219.71 113.03)
+			(xy 181.61 123.19) (xy 181.61 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb0fd87a-7d1a-4380-a63e-d8c5b5def384")
+	)
+	(wire
+		(pts
+			(xy 48.26 85.09) (xy 48.26 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cc2304b4-4583-46b8-827b-e938a7b8a205")
-	)
-	(wire
-		(pts
-			(xy 127 114.3) (xy 142.24 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc6a790f-03d8-411e-9ef8-66224e45b205")
 	)
 	(wire
 		(pts
@@ -7312,7 +7647,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 99.06) (xy 219.71 101.6)
+			(xy 48.26 73.66) (xy 48.26 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7322,13 +7657,13 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 170.18) (xy 139.7 170.18)
+			(xy 105.41 114.3) (xy 105.41 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db479b13-8e45-4b68-8254-cb15e7a73eea")
+		(uuid "de5a88b8-455f-42d9-beba-160d44728e2f")
 	)
 	(wire
 		(pts
@@ -7342,7 +7677,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 52.07) (xy 254 49.53)
+			(xy 260.35 52.07) (xy 260.35 49.53)
 		)
 		(stroke
 			(width 0)
@@ -7369,6 +7704,16 @@
 			(type default)
 		)
 		(uuid "e2579ddd-0136-443f-9cf9-466fee0a0fdc")
+	)
+	(wire
+		(pts
+			(xy 201.93 128.27) (xy 201.93 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e68c95-1e6a-453b-9c62-dd614b7c341c")
 	)
 	(wire
 		(pts
@@ -7402,7 +7747,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 116.84) (xy 243.84 116.84)
+			(xy 60.96 91.44) (xy 64.77 91.44)
 		)
 		(stroke
 			(width 0)
@@ -7412,7 +7757,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 135.89) (xy 19.05 137.16)
+			(xy 26.67 135.89) (xy 26.67 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7432,7 +7777,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 123.19) (xy 104.14 125.73)
+			(xy 124.46 124.46) (xy 124.46 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7452,7 +7797,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 59.69) (xy 256.54 59.69)
+			(xy 250.19 59.69) (xy 266.7 59.69)
 		)
 		(stroke
 			(width 0)
@@ -7482,7 +7827,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 54.61) (xy 256.54 54.61)
+			(xy 262.89 54.61) (xy 266.7 54.61)
 		)
 		(stroke
 			(width 0)
@@ -7492,7 +7837,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 114.3) (xy 104.14 115.57)
+			(xy 124.46 114.3) (xy 124.46 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7509,16 +7854,6 @@
 			(type default)
 		)
 		(uuid "f50d2557-7477-4ab8-acf1-ba2ee5acac1e")
-	)
-	(wire
-		(pts
-			(xy 114.3 114.3) (xy 127 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f72779c8-617b-4f9a-8479-c38f8255c7ba")
 	)
 	(wire
 		(pts
@@ -7540,8 +7875,18 @@
 		)
 		(uuid "fd858e54-c2d3-44cb-b4da-c85c2106b1cb")
 	)
+	(label "VOCM"
+		(at 205.74 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2382b71d-f1c4-4f10-b88e-aa3c3bf2630b")
+	)
 	(label "SCL"
-		(at 240.03 114.3 180)
+		(at 60.96 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7550,8 +7895,38 @@
 		)
 		(uuid "3ae0e4ef-b4f4-41e8-b227-7074ebc64efd")
 	)
+	(label "VCM"
+		(at 251.46 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40619dae-cd0f-4138-9800-61ac56d6bcab")
+	)
+	(label "RTD_B1_R"
+		(at 106.68 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48125039-7755-4967-98b5-d3161a95df6c")
+	)
+	(label "REFOUT"
+		(at 83.82 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "487ac81f-321d-4eaa-bd87-c23c878c68ef")
+	)
 	(label "SDA"
-		(at 240.03 116.84 180)
+		(at 60.96 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7590,6 +7965,76 @@
 		)
 		(uuid "8f2271db-e9eb-4066-8c1d-8b6180d3db25")
 	)
+	(label "RTD_B1"
+		(at 196.85 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "957be053-c2c9-425f-b495-dc32ea74199f")
+	)
+	(label "GUARD"
+		(at 251.46 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "990151cf-f67a-48ab-8c86-228f7d2aeeba")
+	)
+	(label "VOUT"
+		(at 205.74 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d90d04d-cb97-4d07-b2d7-ebeedee48f53")
+	)
+	(label "RTD_T_R"
+		(at 106.68 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a57da6dd-1345-4888-98d0-5ccbda1d4187")
+	)
+	(label "RTD_T"
+		(at 196.85 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b72a11b2-4066-4537-9360-8168351ba8ce")
+	)
+	(label "RTD_B2"
+		(at 196.85 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bdebd31a-3225-49ed-9e8d-b553f21b41b7")
+	)
+	(label "REFP"
+		(at 107.95 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfc133cb-9699-4c2a-97d5-6211e7f70f8f")
+	)
 	(label "VOUT_ADC"
 		(at 147.32 48.26 0)
 		(effects
@@ -7609,6 +8054,26 @@
 			(justify right bottom)
 		)
 		(uuid "c4bc1234-c2c7-4902-9d08-61319bfc2b41")
+	)
+	(label "RTD_B2_R"
+		(at 106.68 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d21c0b5b-5f65-4f68-9e2e-4e9f74fcbbf3")
+	)
+	(label "INP"
+		(at 251.46 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8b764dd-a5f8-4ba4-a199-379ba225134a")
 	)
 	(label "VOCM_ADC"
 		(at 93.98 175.26 0)
@@ -7643,8 +8108,9 @@
 		(uuid "e3ea1b68-75e1-4f06-b35a-cb1e7437f21d")
 	)
 	(symbol
+		(lib_name "GRM155R71C104KA88D_1")
 		(lib_id "GRM155R71C104KA88D:GRM155R71C104KA88D")
-		(at 19.05 139.7 270)
+		(at 26.67 139.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7655,7 +8121,7 @@
 		(fields_autoplaced yes)
 		(uuid "059088db-3f75-4292-a9d6-2fea19979018")
 		(property "Reference" "C25"
-			(at 22.86 139.6999 90)
+			(at 30.48 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7665,8 +8131,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 22.86 142.2399 90)
+		(property "Value" "100nF"
+			(at 30.48 140.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7677,7 +8143,19 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 19.05 139.7 0)
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,19 +8165,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 19.05 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 19.05 139.7 0)
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7710,7 +8177,77 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
-			(at 19.05 139.7 0)
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 26.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 30.48 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 26.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7929,7 +8466,7 @@
 	)
 	(symbol
 		(lib_id "GRM1555C1H102JA01D:GRM1555C1H102JA01D")
-		(at 120.65 154.94 270)
+		(at 120.65 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7937,10 +8474,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0e534603-3249-467c-9336-3e53b84c9659")
 		(property "Reference" "C33"
-			(at 124.46 154.9399 90)
+			(at 123.698 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7950,8 +8486,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF/50V"
-			(at 124.46 157.4799 90)
+		(property "Value" "1nF"
+			(at 123.698 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7962,7 +8498,19 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 120.65 154.94 0)
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 120.65 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7972,19 +8520,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 120.65 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 154.94 0)
+		(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+			(at 120.65 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7995,7 +8532,77 @@
 			)
 		)
 		(property "MP" "GRM1555C1H102JA01D"
-			(at 120.65 154.94 0)
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C76947"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 123.698 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 120.65 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8123,7 +8730,7 @@
 		(dnp no)
 		(uuid "16c5e523-7d58-4d56-b593-dd39249d872c")
 		(property "Reference" "C11"
-			(at 34.544 37.338 90)
+			(at 35.052 38.608 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8133,17 +8740,18 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 35.052 39.624 90)
+			(at 33.02 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8177,19 +8785,7 @@
 			)
 		)
 		(property "L1_min" "0.15"
-			(at 30.48 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/CL05A105KO5NNNC/Samsung/view-part/?ref=eda"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8201,19 +8797,7 @@
 			)
 		)
 		(property "Package" "SMD-2 Samsung"
-			(at 30.48 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/CL05A105KO5NNNC/Samsung/view-part/?ref=snap"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8809,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +8821,7 @@
 			)
 		)
 		(property "E_min" "0.45"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8249,7 +8833,7 @@
 			)
 		)
 		(property "MF" "Samsung"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8845,7 @@
 			)
 		)
 		(property "D_min" "0.95"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8273,7 +8857,7 @@
 			)
 		)
 		(property "D_nom" "1.0"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,7 +8869,7 @@
 			)
 		)
 		(property "L_min" "0.15"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8297,7 +8881,7 @@
 			)
 		)
 		(property "E_max" "0.55"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8309,7 +8893,7 @@
 			)
 		)
 		(property "L_max" "0.35"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8321,7 +8905,7 @@
 			)
 		)
 		(property "A_max" "0.55"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8333,7 +8917,7 @@
 			)
 		)
 		(property "L1_nom" "0.25"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,7 +8929,7 @@
 			)
 		)
 		(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8357,7 +8941,7 @@
 			)
 		)
 		(property "D_max" "1.05"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8369,7 +8953,7 @@
 			)
 		)
 		(property "A_nom" "0.55"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8381,7 +8965,7 @@
 			)
 		)
 		(property "L1_max" "0.35"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8393,7 +8977,7 @@
 			)
 		)
 		(property "A_min" "0.55"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,7 +8989,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8417,7 +9001,7 @@
 			)
 		)
 		(property "MP" "CL05A105KO5NNNC"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8429,7 +9013,7 @@
 			)
 		)
 		(property "E_nom" "0.5"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,7 +9025,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,7 +9037,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8465,7 +9049,7 @@
 			)
 		)
 		(property "L_nom" "0.25"
-			(at 30.48 39.37 0)
+			(at 21.336 39.878 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8477,7 +9061,29 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 35.052 41.656 90)
+			(at 35.052 42.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 30.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" "C29266"
+			(at 30.48 39.37 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8588,10 +9194,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1eae9cfd-eb2d-404d-8ab6-f467b9433282")
 		(property "Reference" "C22"
-			(at 153.67 27.9399 90)
+			(at 152.654 26.924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8601,8 +9206,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/25V"
-			(at 153.67 30.4799 90)
+		(property "Value" "10uF"
+			(at 152.654 29.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8621,9 +9226,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 149.86 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8634,7 +9240,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 µF ±10% 25 V X5R ceramic capacitor 0805"
 			(at 149.86 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8646,6 +9252,76 @@
 			)
 		)
 		(property "MP" "GRM21BR61E106KA73L"
+			(at 149.86 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 149.86 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0805 Murata"
+			(at 149.86 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 149.86 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C84416"
+			(at 149.86 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 152.654 32.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
 			(at 149.86 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8666,6 +9342,297 @@
 			(project "openacqu-ph1"
 				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ESD321DPYR:ESD321DPYR")
+		(at 191.77 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "265b0c13-2608-4936-9186-bfc7d3214fc1")
+		(property "Reference" "D6"
+			(at 186.944 138.684 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESD321DPYR"
+			(at 195.072 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openacqu_footprints:TVS_ESD321DPYR"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description_1" "0.9pF 3.6V ±30kV ESD protection diode with 6.8V 16A TLP clamping for USB 2.0"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "X1SON-2 Texas Instruments"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=eda"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "B"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=snap"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "ESD321DPYR"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 191.77 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "f5c623f2-a8af-4532-83f1-d96d36120460")
+		)
+		(pin "2"
+			(uuid "4e2ab345-7a52-47d1-b42a-5f72ae85e42d")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 181.61 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27d505dc-21f4-4a0c-9e6f-9192d87efc14")
+		(property "Reference" "#PWR069"
+			(at 181.61 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 181.61 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 181.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1859c793-47b9-4ca4-9ba9-e4cb64d630de")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -8743,6 +9710,83 @@
 			(project "openacqu-ph1"
 				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
 					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b803441-e75c-4823-bf27-f309dbf55afe")
+		(property "Reference" "#PWR066"
+			(at 105.41 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 105.41 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6d8204e-d887-4a87-a8f9-b90c8e8ca308")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -9009,6 +10053,169 @@
 		)
 	)
 	(symbol
+		(lib_id "GRM1555C1H102JA01D:GRM1555C1H102JA01D")
+		(at 105.41 143.51 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "369b081b-aacd-4909-8f16-ed58652d10ea")
+		(property "Reference" "C37"
+			(at 102.616 142.4939 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nF"
+			(at 102.362 145.288 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "GRM1555C1H102JA01D"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C76947"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 100.584 146.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 105.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d19de17e-a9ae-42b5-9b89-4d54c905032a")
+		)
+		(pin "2"
+			(uuid "5b94d582-bc87-41bf-aa7e-c41f1a20f730")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ADS122C14IRTER:ADS122C14IRTER")
 		(at 73.66 163.83 0)
 		(unit 1)
@@ -9197,7 +10404,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 113.03 0)
+		(at 48.26 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9207,7 +10414,7 @@
 		(dnp no)
 		(uuid "40f60df9-2258-4076-bca2-126b647b1e8f")
 		(property "Reference" "#PWR059"
-			(at 219.71 119.38 0)
+			(at 48.26 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9218,7 +10425,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 117.094 0)
+			(at 48.26 91.694 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9228,7 +10435,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 113.03 0)
+			(at 48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9239,7 +10446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 113.03 0)
+			(at 48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9250,7 +10457,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 113.03 0)
+			(at 48.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9285,7 +10492,7 @@
 		(fields_autoplaced yes)
 		(uuid "415bdecd-31ff-42ac-8e81-e1b5810af2b5")
 		(property "Reference" "C30"
-			(at 196.85 74.9299 90)
+			(at 196.85 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9295,8 +10502,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF/50V/C0G"
-			(at 196.85 77.4699 90)
+		(property "Value" "1nF"
+			(at 196.85 76.1999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9315,9 +10522,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9328,7 +10536,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9340,6 +10548,76 @@
 			)
 		)
 		(property "MP" "GRM1555C1H102JA01D"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C76947"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 196.85 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9533,6 +10811,7 @@
 		)
 	)
 	(symbol
+		(lib_name "GRM155R71C104KA88D_3")
 		(lib_id "GRM155R71C104KA88D:GRM155R71C104KA88D")
 		(at 177.8 27.94 270)
 		(unit 1)
@@ -9542,10 +10821,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "44434e0e-fc8b-4a48-8b24-4d36cba79081")
 		(property "Reference" "C23"
-			(at 181.61 27.9399 90)
+			(at 180.848 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9555,8 +10833,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 181.61 30.4799 90)
+		(property "Value" "100nF"
+			(at 180.848 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9575,9 +10853,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 177.8 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9588,7 +10867,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
 			(at 177.8 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9600,6 +10879,76 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
+			(at 177.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 177.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 177.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 177.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 177.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 180.848 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X7R"
 			(at 177.8 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9703,6 +11052,220 @@
 		)
 	)
 	(symbol
+		(lib_id "ESD321DPYR:ESD321DPYR")
+		(at 181.61 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ecaca85-8860-43d1-8cfe-0bd17df14d7d")
+		(property "Reference" "D5"
+			(at 176.784 138.684 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESD321DPYR"
+			(at 184.912 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openacqu_footprints:TVS_ESD321DPYR"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description_1" "0.9pF 3.6V ±30kV ESD protection diode with 6.8V 16A TLP clamping for USB 2.0"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "X1SON-2 Texas Instruments"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=eda"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "B"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=snap"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "ESD321DPYR"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 181.61 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "88056721-64ee-4b29-92d7-5f93dcf8e414")
+		)
+		(pin "2"
+			(uuid "796e1155-04b0-45b1-8ded-d0adbcfaa1c3")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GRM1555C1H102JA01D:GRM1555C1H102JA01D")
 		(at 162.56 74.93 90)
 		(mirror x)
@@ -9725,15 +11288,15 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF/50V/C0G"
-			(at 158.75 77.4699 90)
+		(property "Value" "1nF"
+			(at 158.496 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
@@ -9745,9 +11308,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9758,7 +11322,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9770,6 +11334,75 @@
 			)
 		)
 		(property "MP" "GRM1555C1H102JA01D"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C76947"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 156.972 78.994 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9796,6 +11429,7 @@
 		)
 	)
 	(symbol
+		(lib_name "GRM155R71C104KA88D_2")
 		(lib_id "GRM155R71C104KA88D:GRM155R71C104KA88D")
 		(at 195.58 27.94 270)
 		(unit 1)
@@ -9805,10 +11439,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5d54ce18-f88e-410a-89bb-906b585e5af5")
 		(property "Reference" "C24"
-			(at 199.39 27.9399 90)
+			(at 198.628 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9818,8 +11451,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 199.39 30.4799 90)
+		(property "Value" "100nF"
+			(at 198.628 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9838,9 +11471,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 195.58 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9851,7 +11485,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
 			(at 195.58 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9863,6 +11497,76 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
+			(at 195.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 195.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 195.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 195.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 195.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 198.628 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X7R"
 			(at 195.58 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9890,7 +11594,7 @@
 	)
 	(symbol
 		(lib_id "5-1437652-4:5-1437652-4")
-		(at 186.69 125.73 0)
+		(at 220.98 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9901,7 +11605,7 @@
 		(fields_autoplaced yes)
 		(uuid "60b0a10d-feee-4a29-b526-63289677d021")
 		(property "Reference" "J4"
-			(at 193.04 124.4599 0)
+			(at 227.33 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9912,7 +11616,7 @@
 			)
 		)
 		(property "Value" "5-1437652-4"
-			(at 193.04 126.9999 0)
+			(at 227.33 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9923,7 +11627,7 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:TE_5-1437652-4"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9935,7 +11639,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.te.com/en/product-5-1437652-4.html"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9947,7 +11651,7 @@
 			)
 		)
 		(property "Description" "Connector Barrier Strip 3 Position 9.53mm Solder Straight Through Hole 25 Amp Contact"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9959,7 +11663,7 @@
 			)
 		)
 		(property "Comment" "5-1437652-4"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9971,7 +11675,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/5-1437652-4_TE_Connectivity_/_AMP.pdf"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9983,7 +11687,7 @@
 			)
 		)
 		(property "EU_RoHS_Compliance" "Compliant"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9995,7 +11699,7 @@
 			)
 		)
 		(property "MANUFACTURER" "TE Connectivity / AMP"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10007,7 +11711,7 @@
 			)
 		)
 		(property "MPN" "5-1437652-4"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10019,7 +11723,7 @@
 			)
 		)
 		(property "CATALOG" "6PCV-03-006"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10031,7 +11735,7 @@
 			)
 		)
 		(property "PARTREV" "R"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,7 +11747,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/5-1437652-4/TE+Connectivity+%252F+AMP/view-part/"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10055,7 +11759,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 186.69 125.73 0)
+			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10079,6 +11783,83 @@
 			(project "openacqu-ph1"
 				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 191.77 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6447ea41-cf43-420e-9116-a44fe41b5ba4")
+		(property "Reference" "#PWR070"
+			(at 191.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 191.77 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 191.77 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6253484d-5de1-493a-ae6b-5e5293ff2890")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -10338,10 +12119,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6c72286c-2af0-4145-9435-6ed23c9d8f12")
 		(property "Reference" "C32"
-			(at 143.51 154.9399 90)
+			(at 142.748 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10351,8 +12131,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF/50V"
-			(at 143.51 157.4799 90)
+		(property "Value" "10nF"
+			(at 142.748 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10371,9 +12151,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 139.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10384,7 +12165,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
 			(at 139.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10396,6 +12177,76 @@
 			)
 		)
 		(property "MP" "GRM1555C1H103JE01D"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C22400107"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 142.748 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
 			(at 139.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10422,8 +12273,8 @@
 		)
 	)
 	(symbol
-		(lib_id "112640:112640")
-		(at 266.7 57.15 0)
+		(lib_id "ESD321DPYR:ESD321DPYR")
+		(at 201.93 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10431,10 +12282,223 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
+		(uuid "71974617-9b64-4dfb-91db-dabef1a47b7b")
+		(property "Reference" "D7"
+			(at 197.104 138.684 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ESD321DPYR"
+			(at 205.232 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openacqu_footprints:TVS_ESD321DPYR"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description_1" "0.9pF 3.6V ±30kV ESD protection diode with 6.8V 16A TLP clamping for USB 2.0"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "X1SON-2 Texas Instruments"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=eda"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "B"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESD321DPYR/Texas+Instruments/view-part/?ref=snap"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "ESD321DPYR"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 201.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "86e2c68c-5cf0-4183-b639-6122919b4603")
+		)
+		(pin "2"
+			(uuid "69944f99-e753-453a-91d8-46ef26479522")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "112640:112640")
+		(at 276.86 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "72599843-c150-4a4c-9ea6-f22b6ea9ae3d")
 		(property "Reference" "J3"
-			(at 273.05 55.8799 0)
+			(at 271.526 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10445,7 +12509,7 @@
 			)
 		)
 		(property "Value" "112640"
-			(at 273.05 58.4199 0)
+			(at 271.78 64.008 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10456,7 +12520,7 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:AMPHENOL_112640"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +12531,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.amphenolrf.com/en-us/part/112640/352/"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10478,7 +12542,7 @@
 			)
 		)
 		(property "Description" "50 ohm BNC jack, female, edge launch, 1.57 mm board"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,7 +12553,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Amphenol RF"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10500,7 +12564,7 @@
 			)
 		)
 		(property "MPN" "112640"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10511,7 +12575,7 @@
 			)
 		)
 		(property "JLCPN" "C6647756"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10522,7 +12586,7 @@
 			)
 		)
 		(property "Package" "BNC edge mount"
-			(at 266.7 57.15 0)
+			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10626,7 +12690,7 @@
 	)
 	(symbol
 		(lib_id "GRM1555C1H102JA01D:GRM1555C1H102JA01D")
-		(at 114.3 154.94 90)
+		(at 115.57 143.51 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10637,7 +12701,7 @@
 		(dnp no)
 		(uuid "81a3e8cc-9c07-4153-b114-b66885dc35d5")
 		(property "Reference" "C35"
-			(at 110.49 154.9399 90)
+			(at 112.776 142.4939 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10647,19 +12711,31 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF/50V"
-			(at 110.49 157.4799 90)
+		(property "Value" "1nF"
+			(at 112.522 145.288 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 114.3 154.94 0)
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 115.57 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10669,19 +12745,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 154.94 0)
+		(property "Description" "1 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+			(at 115.57 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10692,7 +12757,76 @@
 			)
 		)
 		(property "MP" "GRM1555C1H102JA01D"
-			(at 114.3 154.94 0)
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C76947"
+			(at 115.57 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 110.744 146.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 115.57 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10809,7 +12943,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 19.05 133.35 0)
+		(at 26.67 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10819,7 +12953,7 @@
 		(dnp no)
 		(uuid "8b325c4b-4bf9-4971-a83f-d54f99135c28")
 		(property "Reference" "#PWR062"
-			(at 19.05 137.16 0)
+			(at 26.67 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10830,7 +12964,7 @@
 			)
 		)
 		(property "Value" "+3V3_SYS"
-			(at 18.288 129.54 0)
+			(at 25.908 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10840,7 +12974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 133.35 0)
+			(at 26.67 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10851,7 +12985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 133.35 0)
+			(at 26.67 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +12996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 19.05 133.35 0)
+			(at 26.67 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10906,15 +13040,15 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.22uF/16V"
-			(at 34.036 48.006 90)
+		(property "Value" "0.22uF"
+			(at 38.862 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
@@ -10926,9 +13060,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samsungsem.com/"
 			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10939,7 +13074,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.22 µF ±10% 16 V X7R ceramic capacitor 0402"
 			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10951,6 +13086,75 @@
 			)
 		)
 		(property "MP" "CL05B224KO5NNNC"
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Samsung"
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Samsung"
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samsung"
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C16772"
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 43.942 50.038 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
 			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10989,7 +13193,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b825523-4e38-49a3-8b56-14ece1bd31e8")
 		(property "Reference" "C21"
-			(at 104.14 38.0999 90)
+			(at 104.14 36.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10999,8 +13203,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/25V"
-			(at 104.14 40.6399 90)
+		(property "Value" "10uF"
+			(at 104.14 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11019,9 +13223,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11032,7 +13237,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 µF ±10% 25 V X5R ceramic capacitor 0805"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11044,6 +13249,76 @@
 			)
 		)
 		(property "MP" "GRM21BR61E106KA73L"
+			(at 100.33 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 100.33 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0805 Murata"
+			(at 100.33 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 100.33 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C84416"
+			(at 100.33 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 104.14 41.9099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11070,8 +13345,9 @@
 		)
 	)
 	(symbol
+		(lib_name "GRM155R71C104KA88D_4")
 		(lib_id "GRM155R71C104KA88D:GRM155R71C104KA88D")
-		(at 36.83 139.7 270)
+		(at 40.64 139.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11082,7 +13358,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c76790a-bda8-4b68-af49-fc6cc7a919d7")
 		(property "Reference" "C26"
-			(at 40.64 139.6999 90)
+			(at 44.45 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11092,8 +13368,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 40.64 142.2399 90)
+		(property "Value" "100nF"
+			(at 44.45 140.9699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11104,7 +13380,19 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 36.83 139.7 0)
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 40.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11114,19 +13402,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 36.83 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 36.83 139.7 0)
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+			(at 40.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11137,7 +13414,77 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
-			(at 36.83 139.7 0)
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 44.45 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 40.64 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11164,7 +13511,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 19.05 147.32 0)
+		(at 26.67 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11174,7 +13521,7 @@
 		(dnp no)
 		(uuid "8fbbd760-fa52-4309-a0be-829464c95743")
 		(property "Reference" "#PWR061"
-			(at 19.05 153.67 0)
+			(at 26.67 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11185,7 +13532,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 19.05 151.384 0)
+			(at 26.67 151.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11195,7 +13542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 147.32 0)
+			(at 26.67 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11206,7 +13553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 147.32 0)
+			(at 26.67 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11217,7 +13564,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 19.05 147.32 0)
+			(at 26.67 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11240,8 +13587,9 @@
 		)
 	)
 	(symbol
+		(lib_name "GRM155R71C104KA88D_5")
 		(lib_id "GRM155R71C104KA88D:GRM155R71C104KA88D")
-		(at 219.71 105.41 270)
+		(at 48.26 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11249,10 +13597,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "91e3dae4-cba6-496f-a3ae-0a100dd5692c")
 		(property "Reference" "C34"
-			(at 223.52 105.4099 90)
+			(at 51.308 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11262,8 +13609,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 223.52 107.9499 90)
+		(property "Value" "100nF"
+			(at 51.308 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11274,7 +13621,19 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 219.71 105.41 0)
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 48.26 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11284,19 +13643,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 219.71 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 105.41 0)
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
+			(at 48.26 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +13655,77 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
-			(at 219.71 105.41 0)
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 51.308 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 48.26 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11421,7 +13839,7 @@
 		(dnp no)
 		(uuid "a381f6aa-2021-4109-84bd-493462357972")
 		(property "Reference" "C12"
-			(at 170.434 25.908 90)
+			(at 170.688 26.924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11431,17 +13849,18 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 170.942 28.194 90)
+			(at 168.91 29.972 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11475,19 +13894,7 @@
 			)
 		)
 		(property "L1_min" "0.15"
-			(at 166.37 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/CL05A105KO5NNNC/Samsung/view-part/?ref=eda"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11499,19 +13906,7 @@
 			)
 		)
 		(property "Package" "SMD-2 Samsung"
-			(at 166.37 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/CL05A105KO5NNNC/Samsung/view-part/?ref=snap"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11523,7 +13918,7 @@
 			)
 		)
 		(property "STANDARD" "IPC 7351B"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11535,7 +13930,7 @@
 			)
 		)
 		(property "E_min" "0.45"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11547,7 +13942,7 @@
 			)
 		)
 		(property "MF" "Samsung"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11559,7 +13954,7 @@
 			)
 		)
 		(property "D_min" "0.95"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11571,7 +13966,7 @@
 			)
 		)
 		(property "D_nom" "1.0"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11583,7 +13978,7 @@
 			)
 		)
 		(property "L_min" "0.15"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11595,7 +13990,7 @@
 			)
 		)
 		(property "E_max" "0.55"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11607,7 +14002,7 @@
 			)
 		)
 		(property "L_max" "0.35"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11619,7 +14014,7 @@
 			)
 		)
 		(property "A_max" "0.55"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11631,7 +14026,7 @@
 			)
 		)
 		(property "L1_nom" "0.25"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11643,7 +14038,7 @@
 			)
 		)
 		(property "Description_1" "1 µF ±10% 16V Ceramic Capacitor X5R 0402 (1005 Metric)"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11655,7 +14050,7 @@
 			)
 		)
 		(property "D_max" "1.05"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11667,7 +14062,7 @@
 			)
 		)
 		(property "A_nom" "0.55"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11679,7 +14074,7 @@
 			)
 		)
 		(property "L1_max" "0.35"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11691,7 +14086,7 @@
 			)
 		)
 		(property "A_min" "0.55"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11703,7 +14098,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11715,7 +14110,7 @@
 			)
 		)
 		(property "MP" "CL05A105KO5NNNC"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11727,7 +14122,7 @@
 			)
 		)
 		(property "E_nom" "0.5"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11739,7 +14134,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11751,7 +14146,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11763,7 +14158,7 @@
 			)
 		)
 		(property "L_nom" "0.25"
-			(at 166.37 27.94 0)
+			(at 157.226 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11775,7 +14170,29 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 170.942 30.226 90)
+			(at 170.942 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 166.37 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" "C29266"
+			(at 166.37 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11812,7 +14229,7 @@
 		(fields_autoplaced yes)
 		(uuid "afdae761-31e0-46c7-a191-5f241c7645ff")
 		(property "Reference" "C28"
-			(at 165.1 52.0699 90)
+			(at 165.1 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11822,8 +14239,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF/50V"
-			(at 165.1 54.6099 90)
+		(property "Value" "10nF"
+			(at 165.1 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11842,9 +14259,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 161.29 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11855,7 +14273,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
 			(at 161.29 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11867,6 +14285,76 @@
 			)
 		)
 		(property "MP" "GRM1555C1H103JE01D"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C22400107"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 165.1 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
 			(at 161.29 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11894,7 +14382,7 @@
 	)
 	(symbol
 		(lib_id "GRM1555C1H103JE01D:GRM1555C1H103JE01D")
-		(at 104.14 118.11 270)
+		(at 124.46 119.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11905,7 +14393,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3df197e-d932-498f-a0b3-ff4e7d613a4b")
 		(property "Reference" "C31"
-			(at 107.95 118.1099 90)
+			(at 128.27 118.1099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11915,8 +14403,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF/50V"
-			(at 107.95 120.6499 90)
+		(property "Value" "10nF"
+			(at 128.27 120.6499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11927,7 +14415,19 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 104.14 118.11 0)
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 124.46 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11937,19 +14437,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 104.14 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 118.11 0)
+		(property "Description" "10 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+			(at 124.46 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11960,7 +14449,77 @@
 			)
 		)
 		(property "MP" "GRM1555C1H103JE01D"
-			(at 104.14 118.11 0)
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C22400107"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 128.27 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 124.46 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11996,28 +14555,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b5cd872d-b3c7-4b2b-b462-50a6f20d9ac0")
 		(property "Reference" "C27"
-			(at 78.74 135.8899 90)
+			(at 85.598 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100nF/16V"
-			(at 78.74 138.4299 90)
+		(property "Value" "100nF"
+			(at 85.598 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
@@ -12029,9 +14587,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12042,7 +14601,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 nF ±10% 16 V X7R ceramic capacitor 0402"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12054,6 +14613,76 @@
 			)
 		)
 		(property "MP" "GRM155R71C104KA88D"
+			(at 82.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 82.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 82.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 82.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C71629"
+			(at 82.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 85.598 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12250,6 +14879,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 115.57 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfab99bf-e209-4755-abd3-9f8d956688f3")
+		(property "Reference" "#PWR067"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "487eff63-4eef-48f0-a0c0-04e1fc8d8738")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LMP91200MTX_NOPB:LMP91200MTX_NOPB")
 		(at 232.41 62.23 0)
 		(mirror y)
@@ -12436,7 +15142,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 241.3 129.54 0)
+		(at 62.23 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12446,7 +15152,7 @@
 		(dnp no)
 		(uuid "d67d751c-f7f0-4d9d-a0c9-521268aad359")
 		(property "Reference" "#PWR060"
-			(at 241.3 135.89 0)
+			(at 62.23 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12457,7 +15163,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 241.3 133.604 0)
+			(at 62.23 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12467,7 +15173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 129.54 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12478,7 +15184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 129.54 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12489,7 +15195,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 129.54 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12589,8 +15295,8 @@
 		)
 	)
 	(symbol
-		(lib_id "GRM1555C1H103JE01D:GRM1555C1H103JE01D")
-		(at 127 118.11 270)
+		(lib_id "power:GND")
+		(at 120.65 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12598,32 +15304,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e635ae5a-3b95-443b-917b-0d09ce93d901")
-		(property "Reference" "C36"
-			(at 130.81 118.1099 90)
+		(uuid "dce57825-14dd-45fc-b706-bf865a8ffe7d")
+		(property "Reference" "#PWR068"
+			(at 120.65 157.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10nF/50V"
-			(at 130.81 120.6499 90)
+		(property "Value" "GND"
+			(at 120.65 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
-			(at 127 118.11 0)
+		(property "Footprint" ""
+			(at 120.65 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12634,7 +15338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 118.11 0)
+			(at 120.65 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12644,8 +15348,88 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 127 118.11 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1db07c2f-aeac-4221-b8f7-1567d3b4cae7")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GRM1555C1H103JE01D:GRM1555C1H103JE01D")
+		(at 135.89 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e635ae5a-3b95-443b-917b-0d09ce93d901")
+		(property "Reference" "C36"
+			(at 139.7 118.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 139.7 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openacqu_footprints:CAPC1005X55N"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 nF ±5% 50 V C0G/NP0 ceramic capacitor 0402"
+			(at 135.89 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12656,7 +15440,77 @@
 			)
 		)
 		(property "MP" "GRM1555C1H103JE01D"
-			(at 127 118.11 0)
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "0402 Murata"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "JLCPN" "C22400107"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 139.7 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 135.89 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12927,7 +15781,7 @@
 	)
 	(symbol
 		(lib_id "TMP101NA_3K:TMP101NA_3K")
-		(at 257.81 116.84 0)
+		(at 78.74 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12937,7 +15791,7 @@
 		(dnp no)
 		(uuid "f619bf65-cfb6-4c29-b8f4-3a44b6fc0d69")
 		(property "Reference" "U11"
-			(at 250.698 102.616 0)
+			(at 71.628 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12947,7 +15801,7 @@
 			)
 		)
 		(property "Value" "TMP101NA_3K"
-			(at 255.524 131.572 0)
+			(at 76.454 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12957,7 +15811,7 @@
 			)
 		)
 		(property "Footprint" "openacqu_footprints:SOT95P280X145-6N"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12969,7 +15823,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/tmp101"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12981,7 +15835,7 @@
 			)
 		)
 		(property "Description" "I2C temperature sensor, +/-2 C, SOT-23-6"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12993,7 +15847,7 @@
 			)
 		)
 		(property "JLCPN" "C388175"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13005,7 +15859,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13017,7 +15871,7 @@
 			)
 		)
 		(property "MPN" "TMP101NA/3K"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13029,7 +15883,7 @@
 			)
 		)
 		(property "Package" "SOT-23-6 Texas Instruments"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13041,7 +15895,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/TMP101NA/3K/Texas+Instruments/view-part/"
-			(at 257.81 116.84 0)
+			(at 78.74 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13081,7 +15935,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 219.71 99.06 0)
+		(at 48.26 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13091,7 +15945,7 @@
 		(dnp no)
 		(uuid "ff37fed0-3056-40da-b019-8e082d93df14")
 		(property "Reference" "#PWR058"
-			(at 219.71 102.87 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13102,7 +15956,7 @@
 			)
 		)
 		(property "Value" "+3V3_SYS"
-			(at 218.948 95.25 0)
+			(at 47.498 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13112,7 +15966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 99.06 0)
+			(at 48.26 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13123,7 +15977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 99.06 0)
+			(at 48.26 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13134,7 +15988,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 219.71 99.06 0)
+			(at 48.26 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13151,6 +16005,83 @@
 			(project "openacqu-ph1"
 				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 201.93 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff5ea222-c4d8-41de-9c22-5dcb614b6f0a")
+		(property "Reference" "#PWR071"
+			(at 201.93 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cd7c622-61ba-4cbb-8bdb-f49be47c6bf5")
+		)
+		(instances
+			(project "openacqu-ph1"
+				(path "/2621f8e5-8f03-4409-8fc3-1378e1ab4580/9ebaa838-c22e-40e9-96f7-310bed6977cc"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
