@@ -151,6 +151,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "027eac33-8737-4011-a67d-187f407506eb")
 		(at 116.900287 57.375 90)
@@ -336,6 +337,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "069ef210-fc82-45f3-9803-3fb1eda4b037")
 		(at 114.199069 60.463952 -90)
@@ -521,6 +523,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "0c7933db-be3a-4a87-8d9a-8d645ca47a7a")
 		(at 104.74 73.868219 90)
@@ -1033,6 +1036,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "14d3334d-f7b4-4e29-86ba-1b1774828e1b")
 		(at 118.198475 59.391387 -90)
@@ -1298,6 +1302,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "1518de8b-d945-4bd3-8177-ed2a49b806c3")
 		(at 110.258918 63.838948)
@@ -4063,6 +4068,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "29398103-e7b8-4462-a6f4-7719466fc8b7")
 		(at 102.003213 78.172498 180)
@@ -4328,6 +4334,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "2b895fb6-6ff7-4d49-a17d-d1742ee44739")
 		(at 107 59.375 180)
@@ -4593,6 +4600,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "2decdcec-962f-4a1e-bd45-d8d0bae8a387")
 		(at 130.433285 62.983321 180)
@@ -5988,6 +5996,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm_Pad"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "32d12a1a-4d8a-4b4f-a1c6-2664961dc315")
 		(at 132 45)
@@ -6389,6 +6398,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "3525fe7c-24db-481c-b41e-794d051bb84d")
 		(at 116.900287 59.398671 -90)
@@ -7364,6 +7374,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC2012X140N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "43ed28b6-69c2-43a2-bfbc-3aefa4747f46")
 		(at 129.965926 64.949185 180)
@@ -7953,6 +7964,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:SOT95P280X110-6N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "4b050591-5a95-4fc9-9519-9b7718be14ba")
 		(at 102 75.008219 -90)
@@ -8201,6 +8213,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "4f14922b-f6bf-4cea-a788-6ec4f850bde2")
 		(at 114.5 50.5 90)
@@ -8466,6 +8479,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC2012X140N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "52c15114-0298-4406-806e-87af22c18210")
 		(at 103.24 70.368219 90)
@@ -8730,6 +8744,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm_Pad"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5435de03-41d8-4311-b064-c9564ae522ee")
 		(at 77 105)
@@ -8841,6 +8856,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5692fe2a-da2a-4b5d-b278-3eba6019c515")
 		(at 120 59.002252)
@@ -9629,6 +9645,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "5c62511b-4f2d-426d-a97c-b4f334d64817")
 		(at 107 60.875 180)
@@ -10455,6 +10472,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "618c60c3-ed65-4804-aa4e-5b4889f2ae97")
 		(at 111.34596 67.869894 -90)
@@ -10640,6 +10658,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:TVS_ESD321DPYR"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "69481c1f-d949-43b0-a42c-2753715ec801")
 		(at 115 73.5 -90)
@@ -12399,6 +12418,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "6e54af87-3867-4da0-be49-f3b0537a82fd")
 		(at 113.759866 62.220765 180)
@@ -12584,6 +12604,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "6fb9225e-6a20-4a6a-b0a7-7642d1b51f67")
 		(at 115.476885 58.358062 90)
@@ -14467,6 +14488,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "8bcd2ac5-4de0-4afc-a630-3ff1980d4ae1")
 		(at 122.494627 60.722654 -90)
@@ -14979,6 +15001,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:TVS_ESD321DPYR"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "8d5ffd20-cb4f-4135-9680-990291c381be")
 		(at 115 83 -90)
@@ -15774,6 +15797,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "971fb34d-8ed5-42ae-88ae-06dadb91f712")
 		(at 112.914796 63.458406)
@@ -16039,6 +16063,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "9b70bad0-386b-4fc2-b6d8-9c56e205a437")
 		(at 109.5 62.375 180)
@@ -16304,6 +16329,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "a583f9d7-e711-4a3d-b1ca-5a0aabc5df0c")
 		(at 111.776754 65.986622)
@@ -16569,6 +16595,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:QFN50P300X300X80-17N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "a63277d3-fe3a-4093-a14a-c6449ddb3cd0")
 		(at 111 58.875 90)
@@ -16992,6 +17019,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:SOT95P280X145-6N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ab8b10d2-4f96-4426-81d9-6439fd4bedc5")
 		(at 111 50)
@@ -17398,6 +17426,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm_Pad"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "b38d334b-d640-4886-a45e-bc3eea99e5f8")
 		(at 132 105)
@@ -17509,6 +17538,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "openacqu_footprints:AMPHENOL_112640"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "b9695ce2-1183-4b12-89b2-538dfae55de4")
 		(at 138 59 -90)
@@ -17613,12 +17643,6 @@
 		(path "/9ebaa838-c22e-40e9-96f7-310bed6977cc/72599843-c150-4a4c-9ea6-f22b6ea9ae3d")
 		(sheetname "/ph_sensor/")
 		(sheetfile "ph_sensor.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17830,17 +17854,18 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../library/openacqu_step/112640.stp"
 			(offset
-				(xyz 0 -4.72 -0.785)
+				(xyz 0 -4.72 0.375)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -90 -0)
 			)
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "bb2198a3-7154-4dde-a2dd-e0e6cb39dca0")
 		(at 112.888377 64.736778)
@@ -19536,6 +19561,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c758e018-64d1-46ec-a557-2d5f5e7e0671")
 		(at 115.5 60.458393 90)
@@ -19801,6 +19827,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c9f94115-b327-4804-b5e2-f137aabf04de")
 		(at 109.99912 67.902478 -90)
@@ -19986,6 +20013,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:SOP65P640X120-16N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d23c7ba5-a49a-43f4-b2e7-e08dfb7e47ef")
 		(at 128 59.325 180)
@@ -20423,6 +20451,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d3c07215-cc76-4666-8dbe-96fb8082b2dc")
 		(at 118.187383 57.343484 90)
@@ -20688,6 +20717,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "d42f8054-5dc0-420f-867d-a1979c76c516")
 		(at 124.68974 55.540053 180)
@@ -22878,6 +22908,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:RESC1005X40N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e076be57-11b6-4d2d-96a7-a43f8c117f83")
 		(at 120 57.774051)
@@ -23589,6 +23620,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:TVS_ESD321DPYR"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e64ec0fc-d323-4690-b410-b7eaff01211b")
 		(at 115 92.5 -90)
@@ -24094,6 +24126,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:TE_5-1437652-4"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e86db515-7323-4a8c-9c57-2c8bf1b08cb9")
 		(at 121.261 92.2425 90)
@@ -24262,12 +24295,6 @@
 		(path "/9ebaa838-c22e-40e9-96f7-310bed6977cc/60b0a10d-feee-4a29-b526-63289677d021")
 		(sheetname "/ph_sensor/")
 		(sheetfile "ph_sensor.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24481,17 +24508,18 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../library/openacqu_step/5-1437652-4.step"
 			(offset
-				(xyz 9.53 -3.86 17.78)
+				(xyz 9.53 -13.1 7.1)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ea4879df-e04f-44ed-a9df-7812cd18434b")
 		(at 109.5 65.375 180)
@@ -25863,6 +25891,7 @@
 		)
 	)
 	(footprint "openacqu_footprints:CAPC1005X55N"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "f64c09b9-980b-4208-afe7-82c06555d056")
 		(at 108.933286 55.831808 180)
@@ -26128,6 +26157,7 @@
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.5mm_Pad"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "f7cb96f4-edc2-402f-aae8-a105c0aceaf3")
 		(at 77 45)
@@ -26239,6 +26269,7 @@
 		(embedded_fonts no)
 	)
 	(footprint "openacqu_footprints:IC_TPS22996DRLR"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "f9560ecc-441a-4777-9212-45324ca4ba1d")
 		(at 94.75 81)
@@ -36807,6 +36838,35 @@
 				(xy 137.427011 60.488794) (xy 137.3755 60.5) (xy 129.124 60.5) (xy 129.056961 60.480315) (xy 129.011206 60.427511)
 				(xy 129 60.376) (xy 129 57.624) (xy 129.019685 57.556961) (xy 129.072489 57.511206) (xy 129.124 57.5)
 				(xy 137.3755 57.5)
+			)
+		)
+	)
+	(zone
+		(layer "F.SilkS")
+		(uuid "a8f8914b-0596-4e9c-b656-38e9a4f6444a")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0.3)
+		)
+		(min_thickness 0.25)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 137.311 67.5945) (xy 134.5 67.5945) (xy 134.5 87.5) (xy 137.311 87.5)
+			)
+		)
+		(filled_polygon
+			(layer "F.SilkS")
+			(island yes)
+			(pts
+				(xy 137.254039 67.614185) (xy 137.299794 67.666989) (xy 137.311 67.7185) (xy 137.311 87.376) (xy 137.291315 87.443039)
+				(xy 137.238511 87.488794) (xy 137.187 87.5) (xy 134.624 87.5) (xy 134.556961 87.480315) (xy 134.511206 87.427511)
+				(xy 134.5 87.376) (xy 134.5 67.7185) (xy 134.519685 67.651461) (xy 134.572489 67.605706) (xy 134.624 67.5945)
+				(xy 137.187 67.5945)
 			)
 		)
 	)
