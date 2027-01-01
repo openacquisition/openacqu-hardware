@@ -1,0 +1,17 @@
+{
+  "board": "openacqu-ph1",
+  "notes": "Clockwise degrees to add when generating a JLCPCB CPL. CPL Rotation is counterclockwise-positive, so each offset is subtracted from the KiCad export rotation.",
+  "offsets_cw_deg": {
+    "D3": 180,
+    "J3": 270,
+    "U2": 90,
+    "U3": 90,
+    "U4": 90,
+    "U5": 90,
+    "U6": 90,
+    "U7": 180,
+    "U9": 90,
+    "U10": 180,
+    "U11": 90
+  }
+}
