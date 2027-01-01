@@ -43,6 +43,9 @@
     (property "SOURCE_URL" "https://www.snapeda.com/parts/ADS122C04IRTER/Texas+Instruments/view-part/" (id 13) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
+    (property "JLCPN" "C2670105" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
     (symbol "ADS122C04IRTER_0_0"
       (rectangle (start 0.0 -35.56) (end 25.4 0.0)
         (stroke (width 0.254)) (fill (type background))

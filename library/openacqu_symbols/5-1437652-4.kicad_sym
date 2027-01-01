@@ -43,6 +43,9 @@
     (property "STANDARD" "Manufacturer Recommendations" (id 12) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
+    (property "JLCPN" "C593022" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
     (symbol "5-1437652-4_0_0"
       (rectangle (start -5.08 -5.08) (end 5.08 5.08)
         (stroke (width 0.254)) (fill (type background))

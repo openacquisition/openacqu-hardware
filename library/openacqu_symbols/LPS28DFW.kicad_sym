@@ -34,6 +34,9 @@
     (property "SOURCE_URL" "https://www.snapeda.com/parts/LPS28DFW/STMicroelectronics/view-part/" (id 10) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
+    (property "JLCPN" "C3263277" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
     (symbol "LPS28DFW_0_0"
       (rectangle (start -7.62 -7.62) (end 7.62 7.62)
         (stroke (width 0.254)) (fill (type background))

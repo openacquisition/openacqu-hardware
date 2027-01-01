@@ -105,6 +105,18 @@
 				(justify bottom)
 			)
 		)
+		(property "JLCPN" "C2678419"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(symbol "LMP91200MTX_NOPB_0_0"
 			(rectangle
 				(start -12.7 25.4)

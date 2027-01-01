@@ -95,7 +95,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" "MCP2221AT-I/ST"
+		(property "MP" "MCP2221AT-I/ML"
 			(at -1.778 -37.338 0)
 			(effects
 				(font
@@ -105,7 +105,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description_1" "USB Bridge, USB to I2C/UART USB 2.0 I2C, UART Interface 14-TSSOP"
+		(property "Description_1" "USB Bridge, USB to I2C/UART USB 2.0 I2C, UART Interface QFN-16"
 			(at 24.13 -27.686 0)
 			(effects
 				(font

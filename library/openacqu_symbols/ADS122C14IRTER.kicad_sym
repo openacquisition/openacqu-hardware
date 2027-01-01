@@ -129,6 +129,18 @@
 				(justify bottom)
 			)
 		)
+		(property "JLCPN" "C53283826"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(symbol "ADS122C14IRTER_0_0"
 			(rectangle
 				(start -12.7 15.24)
