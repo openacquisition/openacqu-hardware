@@ -127,7 +127,9 @@ NOZZLE_VENT_PILOT_D = 1.2
 NOZZLE_VENT_DRILL_D = 1.59  # 1/16 in; #52 (1.61 mm) also works
 NOZZLE_SCREW_D = 5.0
 NOZZLE_BODY_POCKET = 4.4  # 2.8 body + 0.8 mm per side; not a locator
-NOZZLE_BODY_POCKET_D = 0.55
+# Ceramic top is 0.375 mm. 0.75 mm keeps the roof clear if the pocket prints
+# 0.3 mm shallow, and stays below the O-ring waist, which starts at 0.80 mm.
+NOZZLE_BODY_POCKET_D = 0.75
 # C11, C12, and R13. The near edge sits inside the body pocket so the two
 # voids are one opening. The other three sides are 0.6 mm outside the courtyards.
 NOZZLE_PASSIVE_X0 = -1.85
@@ -449,6 +451,8 @@ def add_params(doc):
         ("usb_h_mm", USB_H, "USB-C stadium height (Z)"),
         ("board_x1_mm", BOARD_X1, "PA1 right board edge"),
         ("nozzle_base_t_mm", NOZZLE_BASE_T, "Sits on the PCB; captures the O-ring"),
+        ("nozzle_body_pocket_mm", NOZZLE_BODY_POCKET, "Square clearance around the 2.8 mm ceramic"),
+        ("nozzle_body_pocket_d_mm", NOZZLE_BODY_POCKET_D, "Pocket depth; clears ceramic under 0.3 mm print tolerance"),
         ("nozzle_seal_pilot_mm", NOZZLE_SEAL_PILOT_D, "Print; drill to nozzle_seal_drill_mm"),
         ("nozzle_seal_drill_mm", NOZZLE_SEAL_DRILL_D, "#37 drill, from the PCB face, nozzle_seal_drill_depth_mm"),
         ("nozzle_seal_drill_depth_mm", NOZZLE_SEAL_DRILL_DEPTH, "Opens the O-ring waist"),

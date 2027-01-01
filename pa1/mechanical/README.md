@@ -24,7 +24,7 @@ The right wall follows the PA1 board edge (X=116) and the right mounting holes (
 
 ## Nozzle
 
-The base is the right end of the board outline: X=104 to the X=116 edge, with the R6 arcs about H3 and H4. It is **2.6 mm** thick. The drilled O-ring bore sets X/Y. A 4.4 mm square pocket leaves 0.8 mm around the 2.8 mm ceramic so the body cannot hit a wall after print tolerance. That pocket opens into one clearance for C11, C12, and R13.
+The base is the right end of the board outline: X=104 to the X=116 edge, with the R6 arcs about H3 and H4. It is **2.6 mm** thick. The drilled O-ring bore sets X/Y. A 4.4 mm square pocket leaves 0.8 mm around the 2.8 mm ceramic so the body stays clear of the walls after print tolerance. The pocket is **0.75 mm** deep. The ceramic top is 0.375 mm, so the roof still clears the ceramic if the pocket prints 0.3 mm shallow, and the pocket stays below the O-ring waist. That pocket opens into one clearance for C11, C12, and R13.
 
 The port captures the ST O-ring (ID 1.8 mm × 0.5 mm, NBR 70) when the base is flat on the PCB. See AN5937. The barb is **9 mm** above the base and fits Vernier-style **1/8 inch ID × 1/16 inch wall** tubing (hose OD 6.35 mm). A 3/8 inch bell-jar hose needs a reducer onto that tube.
 
