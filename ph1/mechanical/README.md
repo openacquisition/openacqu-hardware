@@ -1,6 +1,6 @@
 # PH1 enclosure
 
-Two-piece FreeCAD clamshell for the PH1 PCBA, started from the TMP1 enclosure. The geometry is still the TMP1 shell, including the Type-K opening, until the probe interface is designed. Screw and light-pipe hardware match TMP1; see `tmp1/mechanical/hardware.md`.
+Two-piece FreeCAD clamshell for the PH1 PCBA, started from the TMP1 enclosure. The shell follows the PH1 board outline (67 × 72 mm) and the bosses sit on H1–H4. The cavity height is carried from TMP1 so the same screw and light pipe fit; see `tmp1/mechanical/hardware.md`.
 
 ## Layout
 
@@ -17,11 +17,14 @@ Two-piece FreeCAD clamshell for the PH1 PCBA, started from the TMP1 enclosure. T
 - Screws enter from the **bottom** into recessed counterbores; Plastite pilots are in the **top** bosses.
 - Bottom has PCB support pads only (clearance holes). Board STEP is Y-flipped to match KiCad coordinates.
 - Light pipe is a rear panel press-fit in the top cover (not board-mounted).
+- The seam between top and bottom passes through the USB-C centerline on the left end (Z 8.70) and the BNC centerline on the right end (Z 7.48). It stays level around both ends and their rounded corners, and slopes along the 55 mm straight run of each side wall.
 
 ## Openings
 
-- **Left wall:** USB-C (J1), stadium **0.5 mm** outside the metal shell (9.94 × 4.16 mm). No overmold recess.
-- **Right wall:** Type-K miniature jack (J4), **17.6 × 9.0 mm** opening with 1.0 mm corners (**0.5 mm** outside the 16.6 × 8.0 mm face). Plug openings face the board edge; screw terminals face the board center.
+- **Left wall:** USB-C (J1), stadium **0.5 mm** outside the metal shell (9.94 × 4.16 mm). No overmold recess, as on PA1.
+- **Right wall:** BNC (J3), **Ø12.0 mm** opening (**0.5 mm** outside the Ø11.0 mm collar). The seam passes through its axis, leaving a semicircle in each half. A Ø17 mm recess, 1.0 mm deep, puts the wall face 10.75 mm behind the jack tip (MIL-STD-348 asks for 10.52 mm for the coupling nut). The recess runs out through the bottom face and leaves 1.0 mm of wall around the opening.
+- **Barrier strip bay:** The top is notched around J4 so the strip is outside the enclosure. The rear wall is **1.5 mm** off the strip and 0.78 mm from D5–D7. The side walls, one toward the BNC and one that keeps H4 inside the cover, are **1.25 mm** off the strip. Corners are square, and the H4 boss is trimmed flush with the wall. These gaps allow for ±0.3 mm print tolerance, ±0.51 mm on the TE housing, and float of the strip pins and the cover screws. The bay walls stop 0.3 mm above the PCB and 0.3 mm short of the bottom rim, and the rim in front of the strip is lowered to the PCB top.
+- **Floor:** A blind slot, 3.0 mm wide and 1.0 mm deep, sits under the J4 pins and leaves 2.0 mm of floor. That gives 3.5 mm below the PCB. Trim the pins to **3.0 mm or less** below the PCB; full-length pins (3.5 mm nominal) reach the bottom of the slot.
 - **Top:** PLP1 pilot Ø2.60 mm over D1 (drill **#31**, Ø3.05 mm, for press-fit)
 - Debug header (J2) is enclosed; no access cutout
 

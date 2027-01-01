@@ -1,5 +1,6 @@
 # Remesh degenerate footprint solids in the KiCad board STEP, then STEP
 # round-trip (same cleanup that cleared FreeCAD's floating-ring ghost).
+# Open shells (the BNC model has no solids) are carried through unchanged.
 # Run: freecadcmd.exe clean_board_step.py
 #
 # Reads:  references/openacqu-ph1-board.kicad-export.step (or .step if no backup)
@@ -24,6 +25,18 @@ def _edge_ok(edge):
         return True
     except Exception:
         return False
+
+
+def _open_shells(shape):
+    """Shells and faces that do not belong to any solid."""
+    if shape.ShapeType == "Solid":
+        return []
+    if shape.ShapeType in ("Shell", "Face"):
+        return [shape]
+    found = []
+    for child in shape.childShapes():
+        found.extend(_open_shells(child))
+    return found
 
 
 def main():
@@ -52,6 +65,10 @@ def main():
         elif meshed.Shells:
             fixed.append(Part.Solid(meshed.Shells[0]))
         remeshed += 1
+
+    shells = _open_shells(shape)
+    fixed.extend(shells)
+    print(f"Kept {len(shells)} open shells")
 
     compound = Part.makeCompound(fixed)
     # Round-trip through STEP like the old mirrored-file fix
